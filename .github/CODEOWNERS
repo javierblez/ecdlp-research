@@ -1,0 +1,3 @@
+# Protect CI workflows and check scripts from unreviewed edits in PRs.
+/.github/ @javierblez
+/tools/ @javierblez
