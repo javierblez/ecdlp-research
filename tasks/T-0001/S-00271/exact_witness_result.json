@@ -1,0 +1,56 @@
+{
+ "ok": true,
+ "curve": {
+  "p": 587,
+  "a": 121,
+  "b": 525,
+  "order_r": 563
+ },
+ "k": 10,
+ "set_A": [
+  0,
+  2,
+  3,
+  5,
+  6,
+  10,
+  16,
+  31,
+  37,
+  38
+ ],
+ "set_B": [
+  0,
+  2,
+  3,
+  5,
+  9,
+  14,
+  31,
+  32,
+  37,
+  43
+ ],
+ "overlap": 6,
+ "energy_A": 266,
+ "energy_B": 266,
+ "energies_equal": true,
+ "hits_A": 1904,
+ "total_A": 8000,
+ "hits_B": 1180,
+ "total_B": 8000,
+ "density_A": 0.238,
+ "density_B": 0.1475,
+ "densities_unequal_exactly": true,
+ "relative_density_difference": 0.3802521008403361,
+ "checks": {
+  "order_prime": true,
+  "energy_A_matches_quadruple_loop": true,
+  "energy_B_matches_quadruple_loop": true,
+  "density_A_matches_bruteforce": true,
+  "density_B_matches_bruteforce": true
+ },
+ "witness_valid": true,
+ "claim": "density_is_not_a_function_of_energy_non_identifiability",
+ "claim_not_made": "that_no_upper_bound_in_terms_of_energy_exists"
+}
