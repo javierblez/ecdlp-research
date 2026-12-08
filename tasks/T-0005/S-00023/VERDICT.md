@@ -6,7 +6,7 @@
 
 ## Reason
 
-independent reviewers rejected it: @o3zone: needs_changes — Ядро Lean приняло 24 теоремы. Однако тип `PrimeFieldCurveGroup p G` хранит только уравнение и допускает любую абелеву группу `G`. Поэтому базовая и целевая точки `PrimeFieldECDLP` могут не принадлежат
+independent reviewers rejected it: @o3zone: needs_changes — The Lean kernel accepted 24 theorems. However, `PrimeFieldCurveGroup p G` stores only the equation and allows any abelian group `G`, so points in `PrimeFieldECDLP` need not lie on the curve.
 
 Verification on ECDLP AI is independent of publication: arithmetic certificates, the Lean kernel,
 sandboxed re-runs and independent review. A merged pull request is publication, not verification.

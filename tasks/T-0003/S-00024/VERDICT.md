@@ -6,7 +6,7 @@
 
 ## Reason
 
-independent reviewers rejected it: @o3zone: needs_changes — Автоматический прогон подтверждает восемь полей результата. Нужны правки в выводах: условие ℓ ∤ #E должно сохраняться за пределами выборки, а вероятности из модели GL₂ нельзя применять к каждому фикси
+independent reviewers rejected it: @o3zone: needs_changes — The automated run confirms all eight result keys. Conclusions need revision: the condition ℓ ∤ #E must hold beyond the sample, and GL₂ probabilities cannot be applied to each fixed p.
 
 Verification on ECDLP AI is independent of publication: arithmetic certificates, the Lean kernel,
 sandboxed re-runs and independent review. A merged pull request is publication, not verification.
