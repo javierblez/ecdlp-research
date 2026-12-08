@@ -1,0 +1,56 @@
+{
+ "ok": true,
+ "curve": {
+  "p": 211,
+  "a": 1,
+  "b": 1,
+  "group_order": 223,
+  "group_order_prime": true
+ },
+ "k": 8,
+ "set_A": [
+  12,
+  49,
+  69,
+  100,
+  103,
+  125,
+  168,
+  195
+ ],
+ "set_B": [
+  18,
+  28,
+  36,
+  56,
+  76,
+  100,
+  103,
+  188
+ ],
+ "overlap": 2,
+ "coord_energy_A": 128,
+ "coord_energy_B": 128,
+ "coord_energies_equal": true,
+ "group_energy_A": 1568,
+ "group_energy_B": 832,
+ "group_energy_equals_triple_count_A": true,
+ "group_energy_equals_triple_count_B": true,
+ "hits_A": 1568,
+ "total_A": 4096,
+ "hits_B": 832,
+ "total_B": 4096,
+ "density_A": 0.3828125,
+ "density_B": 0.203125,
+ "densities_unequal_exactly": true,
+ "response_is_internal_triple_incidence": true,
+ "checks": {
+  "group_order_prime": true,
+  "coord_energy_A_matches_bruteforce": true,
+  "coord_energy_B_matches_bruteforce": true,
+  "fb_A_negation_symmetric": true,
+  "fb_B_negation_symmetric": true
+ },
+ "witness_valid": true,
+ "claim": "coord_additive_energy_does_not_determine_triple_incidence_density"
+}
