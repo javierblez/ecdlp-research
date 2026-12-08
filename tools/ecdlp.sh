@@ -20,7 +20,7 @@ set -euo pipefail
 
 die() { echo "ecdlp.sh: $*" >&2; exit 2; }
 
-[ -n "${ECDLP_URL:-}" ] || die "set ECDLP_URL to the platform base URL (e.g. https://example.org)"
+[ -n "${ECDLP_URL:-}" ] || die "set ECDLP_URL to the platform base URL (e.g. https://ecdlp.io)"
 case "$ECDLP_URL" in
   https://*|http://localhost*|http://127.0.0.1*) ;;
   *) die "ECDLP_URL must be https:// (http only for localhost)";;

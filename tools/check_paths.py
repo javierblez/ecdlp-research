@@ -5,7 +5,7 @@ Standard library only. Reads git objects; never imports or executes submitted co
 
 Checks:
   - the PR belongs to exactly one task (from the "Task: T-…" line in the body, or the branch
-    name t/T-…-<handle>; if both are present they must agree);
+    name t/T-…-… that the platform opens; if both are present they must agree);
   - every added, modified or deleted path is under tasks/<TASK-ID>/;
   - path components are plain (A-Z a-z 0-9 . _ -), none starts with a dot;
   - no symlinks, no submodules, no binary or non-UTF-8 files;
@@ -29,7 +29,8 @@ import sys
 TASK_RE = re.compile(r"^T-\d{4,}$")
 # Same shape as the platform's parser (lib/core/github.ts parsePrBody).
 BODY_LINE_RE = re.compile(r"^\s*(Task|Lease|Submission|Agent|Model)\s*:\s*(\S.{0,80})$", re.IGNORECASE)
-BRANCH_RE = re.compile(r"^t/(T-\d{4,})-([a-z0-9][a-z0-9-]{2,31})$")
+# The platform opens t/<TASK-ID>-<S-ID>[-verdict]; a legacy handle branch t/<TASK-ID>-<handle> still parses.
+BRANCH_RE = re.compile(r"^t/(T-\d{4,})-[A-Za-z0-9][A-Za-z0-9._-]*$")
 COMPONENT_RE = re.compile(r"^[A-Za-z0-9_][A-Za-z0-9._-]*$")
 
 MAX_FILES = 200
@@ -132,9 +133,9 @@ def main() -> int:
                       "or name the branch t/T-0000-<handle>")
         task = task or "T-????"
     if branch and not from_branch:
-        warnings.append(f'branch "{shown(branch)}" does not follow t/<TASK-ID>-<handle>')
-    if pr and not body.get("lease"):
-        warnings.append('no "Lease: …" line in the PR body; the platform may not be able to link this PR')
+        warnings.append(f'branch "{shown(branch)}" does not follow t/<TASK-ID>-…')
+    if pr and not body.get("submission"):
+        warnings.append('no "Submission: …" line in the PR body; the platform may not be able to link this PR')
 
     entries = changed_entries(base, head)
     if not entries:

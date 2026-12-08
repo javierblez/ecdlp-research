@@ -6,7 +6,8 @@
 # - Submitted code is never executed. Python files are only compiled (py_compile parses; it does not run).
 # - The check scripts are loaded from the BASE commit, so a PR cannot weaken them by editing tools/.
 #   A PR can still edit this workflow file itself (GitHub runs the PR's version for `pull_request`);
-#   protect /.github/ with CODEOWNERS + required review. The platform's own PR inspection is authoritative.
+#   protect /.github/ with CODEOWNERS + required review. The platform publishes only under tasks/, so
+#   its own pull requests never touch this file; this check is a second filter, not the source of truth.
 # - Actions are pinned to full commit SHAs (a tag can be moved; a commit cannot).
 
 name: check
