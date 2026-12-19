@@ -1,0 +1,506 @@
+[
+ {
+  "cell": 0,
+  "bits": 24,
+  "db": 6,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 1,
+  "bits": 24,
+  "db": 6,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 2,
+  "bits": 24,
+  "db": 6,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 3,
+  "bits": 24,
+  "db": 6,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 4,
+  "bits": 24,
+  "db": 6,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 5,
+  "bits": 24,
+  "db": 6,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 6,
+  "bits": 24,
+  "db": 6,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 7,
+  "bits": 24,
+  "db": 6,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 8,
+  "bits": 24,
+  "db": 8,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 9,
+  "bits": 24,
+  "db": 8,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 10,
+  "bits": 24,
+  "db": 8,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 11,
+  "bits": 24,
+  "db": 8,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 12,
+  "bits": 24,
+  "db": 8,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 13,
+  "bits": 24,
+  "db": 8,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 14,
+  "bits": 24,
+  "db": 8,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 15,
+  "bits": 24,
+  "db": 8,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 16,
+  "bits": 24,
+  "db": 10,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 17,
+  "bits": 24,
+  "db": 10,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 18,
+  "bits": 24,
+  "db": 10,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 19,
+  "bits": 24,
+  "db": 10,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 20,
+  "bits": 24,
+  "db": 10,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 21,
+  "bits": 24,
+  "db": 10,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 22,
+  "bits": 24,
+  "db": 10,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 23,
+  "bits": 24,
+  "db": 10,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 24,
+  "bits": 32,
+  "db": 10,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 25,
+  "bits": 32,
+  "db": 10,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 26,
+  "bits": 32,
+  "db": 10,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 27,
+  "bits": 32,
+  "db": 10,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 28,
+  "bits": 32,
+  "db": 10,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 29,
+  "bits": 32,
+  "db": 10,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 30,
+  "bits": 32,
+  "db": 10,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 31,
+  "bits": 32,
+  "db": 10,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 32,
+  "bits": 32,
+  "db": 12,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 33,
+  "bits": 32,
+  "db": 12,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 34,
+  "bits": 32,
+  "db": 12,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 35,
+  "bits": 32,
+  "db": 12,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 36,
+  "bits": 32,
+  "db": 12,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 37,
+  "bits": 32,
+  "db": 12,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 38,
+  "bits": 32,
+  "db": 12,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 39,
+  "bits": 32,
+  "db": 12,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 40,
+  "bits": 32,
+  "db": 14,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 41,
+  "bits": 32,
+  "db": 14,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 42,
+  "bits": 32,
+  "db": 14,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 43,
+  "bits": 32,
+  "db": 14,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 44,
+  "bits": 32,
+  "db": 14,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 45,
+  "bits": 32,
+  "db": 14,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 46,
+  "bits": 32,
+  "db": 14,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 47,
+  "bits": 32,
+  "db": 14,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 48,
+  "bits": 36,
+  "db": 12,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 49,
+  "bits": 36,
+  "db": 12,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 50,
+  "bits": 36,
+  "db": 12,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 51,
+  "bits": 36,
+  "db": 12,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 52,
+  "bits": 36,
+  "db": 12,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 53,
+  "bits": 36,
+  "db": 12,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 54,
+  "bits": 36,
+  "db": 12,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 55,
+  "bits": 36,
+  "db": 12,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 56,
+  "bits": 36,
+  "db": 14,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 57,
+  "bits": 36,
+  "db": 14,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 58,
+  "bits": 36,
+  "db": 14,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 59,
+  "bits": 36,
+  "db": 14,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 60,
+  "bits": 36,
+  "db": 14,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 61,
+  "bits": 36,
+  "db": 14,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 62,
+  "bits": 36,
+  "db": 14,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 63,
+  "bits": 36,
+  "db": 14,
+  "w": 64,
+  "capmult": 32
+ },
+ {
+  "cell": 64,
+  "bits": 36,
+  "db": 16,
+  "w": 1,
+  "capmult": 4
+ },
+ {
+  "cell": 65,
+  "bits": 36,
+  "db": 16,
+  "w": 1,
+  "capmult": 32
+ },
+ {
+  "cell": 66,
+  "bits": 36,
+  "db": 16,
+  "w": 4,
+  "capmult": 4
+ },
+ {
+  "cell": 67,
+  "bits": 36,
+  "db": 16,
+  "w": 4,
+  "capmult": 32
+ },
+ {
+  "cell": 68,
+  "bits": 36,
+  "db": 16,
+  "w": 16,
+  "capmult": 4
+ },
+ {
+  "cell": 69,
+  "bits": 36,
+  "db": 16,
+  "w": 16,
+  "capmult": 32
+ },
+ {
+  "cell": 70,
+  "bits": 36,
+  "db": 16,
+  "w": 64,
+  "capmult": 4
+ },
+ {
+  "cell": 71,
+  "bits": 36,
+  "db": 16,
+  "w": 64,
+  "capmult": 32
+ }
+]
