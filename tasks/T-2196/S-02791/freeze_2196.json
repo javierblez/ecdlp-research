@@ -1,0 +1,45 @@
+{
+ "task": "T-2196",
+ "preregistered_at_utc": "2026-12-19T21:39:54.379201+00:00",
+ "design": {
+  "curves": 20,
+  "fresh_rows_per_J": 100,
+  "J": [
+   8,
+   16,
+   32,
+   64
+  ],
+  "table_blocks": {
+   "8": [
+    2240,
+    2339
+   ],
+   "16": [
+    2340,
+    2439
+   ],
+   "32": [
+    2440,
+    2539
+   ],
+   "64": [
+    2540,
+    2639
+   ]
+  },
+  "assignment": "table=base+5*curve+k",
+  "salts": {
+   "start0": "0x5354415254",
+   "salt219": "0x53414c545f323139",
+   "salt220": "0x53414c545f323230"
+  },
+  "additions": 16000000,
+  "primary_runs": 1200
+ },
+ "inputs2196_sha256": "b41566feeab071b1b9dd9755782fb55d089f4d5bc7de8cfb551b0ec4eccdf8e4",
+ "fresh_idx_range": [
+  2920,
+  3319
+ ]
+}
