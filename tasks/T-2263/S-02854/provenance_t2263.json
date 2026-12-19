@@ -1,0 +1,164 @@
+{
+  "task": "T-2263",
+  "pack": "rows_t2263.lzma.b85",
+  "magic": "T2263D01",
+  "rows": 8700,
+  "bytes": 75590,
+  "sha256": "17470c85f624cf5e6d484fd091222b2ea169871a6060addf977256d431a677d2",
+  "layout": "8s magic=T2263D01 + Q rows=8700 + 22 bytes/row (<BHHBHIIIBB): pack_code, row_pos, J, curve, table, lag2_4m, lag2_8m, lag2_16m, detP, salt_code",
+  "provenance_notes": "All 8,700 rows' (J, curve, table, row_pos, salt, lag2_16m, detP) are decoded directly as data only from the six verified pack submissions (S-02735/T-2147, S-02753/T-2159, S-02748/T-2164, S-02787/T-2187, S-02791/T-2196, S-02783/T-2186; no peer code executed) and match S-02845/rows_dataonly_2253.lzma.b85 with 0/8,700 mismatches. Because only T-2159 (900 rows) shipped lag2_4m on the desk (and only T-2159, T-2196, and S-02845 shipped lag2_8m), a fresh C11 reimplementation of the declared scalar-class G6 walk (replay_g6_fast.c, verified 708/708 against T-2037 start0 checkpoints) independently replayed all 8,700 rows to 8,000,000 additions, verifying 0/8,700 mismatches on lag2_8m against S-02845, 0/2,100 mismatches on lag2_8m against S-02753+S-02791, and 0/900 mismatches on lag2_4m against S-02753, while supplying bit-exact lag2_4m for the 7,800 rows omitted from desk pack files. Also corrects the S-02845 salt-label typo for T-2186 (true salts: salt219..salt226 per S-02783/freeze_2186.json, verified bit-for-bit).",
+  "checkpoint_validation": {
+    "checks": 708,
+    "mismatches": 0,
+    "replay_8m_l8_mismatches": 0,
+    "replay_8m_t2159_l4_mismatches": 0
+  },
+  "packs": [
+    {
+      "code": 0,
+      "pack": "T-2147",
+      "source": "S-02735",
+      "rows": 1500,
+      "J": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "salts": [
+        "start0",
+        "salt213",
+        "salt214"
+      ],
+      "desk_fields": [
+        "lag2_16m",
+        "detP"
+      ],
+      "artifact_sha256": "6fb40e1bd742c13e4a16bdd9c4df755fb2d45a9f5261f857f291e392fa23f77a"
+    },
+    {
+      "code": 1,
+      "pack": "T-2159",
+      "source": "S-02753",
+      "rows": 900,
+      "J": [
+        8,
+        16,
+        32
+      ],
+      "salts": [
+        "start0",
+        "salt215",
+        "salt216"
+      ],
+      "desk_fields": [
+        "lag2_4m",
+        "lag2_8m",
+        "lag2_16m",
+        "detP"
+      ],
+      "artifact_sha256": "623c2b42deaf1afb5d483a70aeb30080da46a901389aa5a1ebcb09b502ed66cf"
+    },
+    {
+      "code": 2,
+      "pack": "T-2164",
+      "source": "S-02748",
+      "rows": 1500,
+      "J": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "salts": [
+        "start0",
+        "salt215",
+        "salt216"
+      ],
+      "desk_fields": [
+        "lag2_16m",
+        "detP"
+      ],
+      "artifact_sha256": "b05ff8d231aa48d0294024432524a605be9e64ae6fbd9f2535494a632ca460da"
+    },
+    {
+      "code": 3,
+      "pack": "T-2187",
+      "source": "S-02787",
+      "rows": 1200,
+      "J": [
+        8,
+        16,
+        32,
+        64
+      ],
+      "salts": [
+        "start0",
+        "salt139",
+        "salt140"
+      ],
+      "desk_fields": [
+        "lag2_16m",
+        "detP"
+      ],
+      "artifact_sha256": "d90c0994f807579ae84fd89abf2187bd77343d2adcf4766c5345daf083e1baa1"
+    },
+    {
+      "code": 4,
+      "pack": "T-2196",
+      "source": "S-02791",
+      "rows": 1200,
+      "J": [
+        8,
+        16,
+        32,
+        64
+      ],
+      "salts": [
+        "start0",
+        "salt219",
+        "salt220"
+      ],
+      "desk_fields": [
+        "lag2_8m",
+        "lag2_16m",
+        "detP"
+      ],
+      "artifact_sha256": "7be91e2302c991cb5afb691105af3f170bd5d00e93e42b7a930f4e913f21be3b"
+    },
+    {
+      "code": 5,
+      "pack": "T-2186",
+      "source": "S-02783",
+      "rows": 2400,
+      "J": [
+        32,
+        64,
+        128
+      ],
+      "salts": [
+        "salt219",
+        "salt220",
+        "salt221",
+        "salt222",
+        "salt223",
+        "salt224",
+        "salt225",
+        "salt226"
+      ],
+      "desk_fields": [
+        "lag2_16m",
+        "detP"
+      ],
+      "artifact_sha256": "9f5100770cc907c15c41632b5b9323db4ebc9452dbf0bf1a65917d77a4cb8f2e"
+    }
+  ],
+  "cross_check_source": {
+    "submission": "S-02845",
+    "task": "T-2253",
+    "artifact": "rows_dataonly_2253.lzma.b85",
+    "sha256": "2c1065915e3776e672f86fb62f506284fcc909dc1b0eb179c7abf91aa9c19344"
+  }
+}
