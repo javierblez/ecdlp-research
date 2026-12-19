@@ -1,0 +1,26 @@
+paired end-game increment inc=(adds(DB=14)-adds(DB=10))/sqrt(pi r/12), 40 bits, A=6, J=256, index+1 escape; 800 instances (20 curves x 40 targets) per cell; 95%% cluster bootstrap over curves (400)
+unsolved (censored at 30 sqrt r) runs: 0 of 4800
+w  n   mean  sd   CV [CI]   tail-model CV=1/sqrt(3w)  tail-model mean=w(2^14-2^10)/2/ideal | p5  frac<0.1mean  frac<0
+ 4  800 0.1533 0.2918 1.904 [1.616,2.150]  0.289  0.0601 | 0.0000 0.176 0.000
+16  800 0.3595 0.3316 0.923 [0.866,0.983]  0.144  0.2403 | 0.0000 0.124 0.000
+64  800 0.8186 0.6377 0.779 [0.746,0.816]  0.072  0.9613 | 0.0000 0.102 0.000
+CV ratio CV(w=4)/CV(w=64) [CI]: 2.443 ; tail model predicts 4.00, completion-count model ~1
+  CV(4)/CV(64) 95% CI [2.029,2.777]
+end-game delay per walker in steps D = (adds(DB=14)-adds(DB=10))/w: if the solve waits for ONE trail to reach the next distinguished point downstream of the merge, D is about exponential with mean 2^14 (CV 1, median/mean 0.693, p90/mean 2.303, fraction below 0.1 mean 0.095)
+  w= 4  mean D 19641 (2^14=16384)  CV 1.908  median/mean 0.512  p90/mean 2.138  frac<0.1 mean 0.176
+  w=16  mean D 11491 (2^14=16384)  CV 0.924  median/mean 0.769  p90/mean 2.260  frac<0.1 mean 0.124
+  w=64  mean D 6544 (2^14=16384)  CV 0.780  median/mean 0.859  p90/mean 2.106  frac<0.1 mean 0.101
+correlation of the increment with the baseline cost at DB=10 (mechanism b: strongly negative), Pearson and Spearman
+  w= 4  Pearson -0.118 [-0.161,-0.075]  Spearman -0.050 [-0.112,0.005]
+  w=16  Pearson -0.020 [-0.072,0.034]  Spearman 0.015 [-0.037,0.068]
+  w=64  Pearson -0.190 [-0.260,-0.107]  Spearman -0.180 [-0.244,-0.115]
+correlation of the increment with the extra distinguished points DB=14 minus DB=10 (mechanism a: completions owed)
+  w= 4  Pearson 0.140 [0.094,0.184]  mean dDP -477.5
+  w=16  Pearson 0.058 [-0.006,0.105]  mean dDP -477.0
+  w=64  Pearson 0.261 [0.191,0.333]  mean dDP -503.5
+cap restarts (reseeds, summed over the two runs of an instance): nonzero in
+  w= 4  3 of 800 instances (max 1)
+  w=16  0 of 800 instances (max 0)
+  w=64  0 of 800 instances (max 0)
+curves certified 20 solves verified 4800 of 4800
+{"D_mean_w16": 11491, "D_mean_w4": 19641, "D_mean_w64": 6544, "curves": 20, "cv_w16": 0.923, "cv_w4": 1.904, "cv_w64": 0.779, "rbase_w16": -0.02, "rbase_w4": -0.118, "rbase_w64": -0.19, "rows": 4800, "unsolved": 0, "verified": 4800}
