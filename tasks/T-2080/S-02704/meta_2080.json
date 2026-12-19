@@ -1,0 +1,59 @@
+{
+ "task": "T-2080",
+ "seeds_first": 100,
+ "seeds_last": 199,
+ "n_seeds": 100,
+ "J_list": [
+  1,
+  2,
+  4,
+  8,
+  16
+ ],
+ "T_list": [
+  1,
+  2,
+  4,
+  8,
+  16
+ ],
+ "k_list": [
+  24,
+  28,
+  32
+ ],
+ "n_curves": 60,
+ "dpbits_offsets": [
+  -4,
+  -3,
+  -2,
+  -1,
+  0
+ ],
+ "u_nominal": [
+  0.0625,
+  0.125,
+  0.25,
+  0.5,
+  1
+ ],
+ "cap_mult": 20.0,
+ "arm1": {
+  "rows": 750000,
+  "solved_verified": 722031,
+  "censored": 27969,
+  "timeouts_zero": 521444,
+  "delta_nonzero": 81,
+  "b85_bytes": 184395,
+  "sha256": "a08fbc57e0a816312f68af6152e1a8db750ee9c7353db708ac91465a93c7f9e8"
+ },
+ "arm0": {
+  "rows": 150000,
+  "solved_verified": 131844,
+  "censored": 18156,
+  "restarts_nonzero": 14,
+  "b85_bytes": 12835,
+  "sha256": "2fa348e53821261e5cbc3fe3a2bd8fa6d175b14709d04d58d9dbeee376d741ac"
+ },
+ "curves_file_sha256": "2a4cabbc4f04b32243cf13f815316012cd00c828756b0d0e54e3cfeb30c2c7ed"
+}
