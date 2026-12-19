@@ -1,0 +1,10 @@
+T-1971: curve-attached component of class-walk cost, 44 bits, A=6, J=256, DB=10, class-functional (index+1) escape; cost = additions/sqrt(r)
+curves 6, targets per curve [2500, 2500, 2500, 2500, 2500, 2500], verified 15000 of 15000, unsolved 0
+per-curve mean cost: 0.5227 0.5302 0.5342 0.5244 0.5341 0.5311  grand mean 0.5294  within-curve CV 0.5091
+per-curve mean / grand mean: 0.9872 1.0014 1.0090 0.9904 1.0088 1.0031
+ICC(1) -0.00007 ; targets-bootstrap 95% [-0.00027, 0.00130] ; curve-cluster bootstrap (6 clusters) 95% [-0.00036, 0.00008]
+between-curve F 0.8203 (df 5, 14994) ; permutation p (5000 perms) 0.5321
+largest/smallest per-curve mean 1.0221 ; noise-only (permutation) median 1.0254, 95% upper 1.0413, P(>=obs) 0.6479
+achieved 3-SE minimum detectable per-curve ratio (vs grand mean) 1.0308 ; between two curves 1.0435
+covariate Spearman (rho, exact permutation p over 720 labelings): trace_t (0.371, 0.497); abs_trace (-0.429, 0.419); r_over_p (0.257, 0.658); log2_r (-0.714, 0.136)
+{"curves": 6, "rows": 15000, "verified": 15000, "unsolved": 0, "min_targets": 2500, "icc": -0.0001, "perm_p_gt_0.01": true, "mde_lt_1.05": true, "icc_ci_contains_zero": true, "covariates": 4}
