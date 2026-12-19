@@ -1,0 +1,41 @@
+paired random/index+1 escape, A=2, 40 bits, J=256, 20 curves x 8 sessions = 160 paired sessions per cell, shared table, W=64 walkers; x=2^DB/(2J); 95% cluster bootstrap over curves (400 resamples); censored sessions: 19 of 3840
+DB=10 x=2 (sqrt(1+x)=1.732), end-game share E/D at m=1..32: 0.030 0.021 0.014 0.009 0.004 0.001
+  m  tame  det_adds/session  ratio [CI]  pred_sqrt(1+x)+E  pred_sqrt(1+x f/f1)+E | merges/Madd rand det | f=destroyed [CI] | useful/session
+   1  32    1182497  1.505 [1.284,1.726]  1.710  1.710 | 0.6 0.8 | 0.335 [0.221,0.421] | 1.00
+   2  27    1738743  1.690 [1.572,1.827]  1.717  2.469 | 1.1 9.4 | 0.880 [0.862,0.893] | 2.06
+   4  21    2575083  1.598 [1.505,1.687]  1.722  2.544 | 1.9 30.6 | 0.937 [0.931,0.941] | 4.16
+   8  17    3814356  1.658 [1.606,1.708]  1.725  2.571 | 3.4 73.1 | 0.954 [0.949,0.958] | 8.19
+  16  13    8123634  1.173 [0.777,1.580]  1.729  2.612 | 5.3 316.3 | 0.983 [0.968,0.989] | 16.29
+  32  10   35730254  0.440 [0.339,0.639]  1.731  2.623 | 9.1 724.0 | 0.987 [0.986,0.989] | 32.48
+  m  adds/target rand det | informative hits/session rand det | useful/session | censored rand det
+   1    1779492   1182497 |      1.0      1.0 | 1.00 | 0 0
+   2    1468968    869372 |      3.3     16.3 | 2.06 | 0 0
+   4    1028881    643771 |      7.9     78.9 | 4.16 | 0 0
+   8     790757    476794 |     21.2    279.0 | 8.19 | 0 0
+  16     595545    507727 |     50.6   2569.1 | 16.29 | 0 1
+  32     491294   1116570 |    142.6  25867.7 | 32.48 | 0 9
+  slope of log(ratio) vs log m, m=1..8 only: 0.0340 [-0.0379,0.1116]
+  slope of log(ratio) vs log m: -0.2970 [-0.3847,-0.1969]
+  slope of f vs log m: 0.1478 [0.1302,0.1716]
+  slope of log(ratio/pred_sqrt) vs log m: -0.3006 [-0.3882,-0.2003]
+DB=12 x=8 (sqrt(1+x)=3.000), end-game share E/D at m=1..32: 0.108 0.075 0.053 0.036 0.017 0.004
+  m  tame  det_adds/session  ratio [CI]  pred_sqrt(1+x)+E  pred_sqrt(1+x f/f1)+E | merges/Madd rand det | f=destroyed [CI] | useful/session
+   1  32    1333301  2.273 [1.979,2.561]  2.784  2.784 | 0.3 0.8 | 0.560 [0.495,0.610] | 1.00
+   2  27    1912100  2.479 [2.327,2.610]  2.849  3.367 | 0.6 3.1 | 0.817 [0.796,0.834] | 2.05
+   4  21    2733997  2.639 [2.464,2.827]  2.895  3.564 | 0.9 8.6 | 0.892 [0.885,0.898] | 4.15
+   8  17    4018062  2.699 [2.594,2.805]  2.928  3.673 | 1.5 20.1 | 0.926 [0.917,0.932] | 8.18
+  16  13    8337038  1.992 [1.347,2.660]  2.965  3.810 | 2.3 85.2 | 0.973 [0.947,0.982] | 16.29
+  32  10   33237669  0.845 [0.646,1.264]  2.991  3.860 | 3.9 193.4 | 0.980 [0.975,0.982] | 32.46
+  m  adds/target rand det | informative hits/session rand det | useful/session | censored rand det
+   1    3030322   1333301 |      1.0      1.0 | 1.00 | 0 0
+   2    2370071    956050 |      2.7      5.9 | 2.05 | 0 0
+   4    1803468    683499 |      6.7     23.5 | 4.15 | 0 0
+   8    1355603    502258 |     16.0     80.6 | 8.18 | 0 0
+  16    1037701    521065 |     38.5    710.1 | 16.29 | 0 1
+  32     877281   1038677 |    110.1   6428.0 | 32.46 | 0 8
+  slope of log(ratio) vs log m, m=1..8 only: 0.0834 [0.0248,0.1581]
+  slope of log(ratio) vs log m: -0.2302 [-0.3241,-0.1112]
+  slope of f vs log m: 0.1072 [0.0948,0.1204]
+  slope of log(ratio/pred_sqrt) vs log m: -0.2504 [-0.3448,-0.1312]
+curves certified 20 recovered scalars verified 39744 sessions 3840
+{"censored": 19, "curves": 20, "f_db12_m32": 0.98, "ratio_db10_m1": 1.505, "ratio_db10_m32": 0.44, "ratio_db12_m1": 2.273, "ratio_db12_m32": 0.845, "rows": 3840, "scalars": 39744, "slope8_db12": 0.083, "slope_db12": -0.23}
