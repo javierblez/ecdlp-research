@@ -1,0 +1,331 @@
+{
+ "aux_start0_orig_fixed": {
+  "auc": 0.8341404358353511,
+  "ci_curve": [
+   0.8026477832512315,
+   0.8696441539578794
+  ],
+  "ci_table": [
+   0.7694388100067613,
+   0.8953748006379585
+  ],
+  "n_neg": 59,
+  "n_pos": 56
+ },
+ "fresh_rows_per_salt": 590,
+ "fresh_total_additions": 28320000000,
+ "model": "scalar-class G6 walk (not lab x_can engine); primary set = 590 fresh rows",
+ "per_salt": {
+  "0": {
+   "auc": 0.812352603735101,
+   "auc_ci_curve": [
+    0.7428260869565217,
+    0.881055452484024
+   ],
+   "auc_ci_table": [
+    0.7301980198019802,
+    0.8854664027017585
+   ],
+   "gap_cluster": {
+    "exceed_distinct": 0,
+    "mild_total": 29,
+    "per_J": {
+     "128": {
+      "clean_n": 208,
+      "clean_q95": 7,
+      "exceed": 0,
+      "mild_n": 12
+     },
+     "256": {
+      "clean_n": 77,
+      "clean_q95": 5,
+      "exceed": 0,
+      "mild_n": 3
+     },
+     "64": {
+      "clean_n": 256,
+      "clean_q95": 3945342,
+      "exceed": 0,
+      "mild_n": 14
+     }
+    }
+   },
+   "hr_ci_curve": [
+    1.6125056865182528,
+    2.1256595188005782
+   ],
+   "hr_ci_table": [
+    1.5639102266115485,
+    2.131851330725366
+   ],
+   "hr_late": 1.8472379433005965,
+   "n_deep_excluded": 20,
+   "n_neg": 541,
+   "n_pos": 29,
+   "outcomes": {
+    "clean": 541,
+    "deep": 20,
+    "persistent_mild": 29
+   },
+   "period": {
+    "flag_counts": {
+     "clean_flag": 107,
+     "clean_noflag": 434,
+     "deep_flag": 20,
+     "deep_noflag": 0,
+     "mild_flag": 0,
+     "mild_noflag": 29
+    },
+    "primitive_P_hist": {
+     "4": 103,
+     "5": 1,
+     "6": 20,
+     "7": 1,
+     "8": 2
+    }
+   },
+   "q_mid_auc": 0.6457390528395691
+  },
+  "1": {
+   "auc": 0.8223325746603214,
+   "auc_ci_curve": [
+    0.7851752793963129,
+    0.8700207468879668
+   ],
+   "auc_ci_table": [
+    0.7488547286979538,
+    0.8834851349029043
+   ],
+   "gap_cluster": {
+    "exceed_distinct": 0,
+    "mild_total": 27,
+    "per_J": {
+     "128": {
+      "clean_n": 205,
+      "clean_q95": 3695162,
+      "exceed": 0,
+      "mild_n": 14
+     },
+     "256": {
+      "clean_n": 79,
+      "clean_q95": 5,
+      "exceed": 0,
+      "mild_n": 1
+     },
+     "64": {
+      "clean_n": 253,
+      "clean_q95": 3963976,
+      "exceed": 0,
+      "mild_n": 12
+     }
+    }
+   },
+   "hr_ci_curve": [
+    1.6121513601458624,
+    2.06345810341025
+   ],
+   "hr_ci_table": [
+    1.5632681032852147,
+    2.064147497767149
+   ],
+   "hr_late": 1.8120451856877269,
+   "n_deep_excluded": 26,
+   "n_neg": 537,
+   "n_pos": 27,
+   "outcomes": {
+    "clean": 537,
+    "deep": 26,
+    "persistent_mild": 27
+   },
+   "period": {
+    "flag_counts": {
+     "clean_flag": 100,
+     "clean_noflag": 437,
+     "deep_flag": 26,
+     "deep_noflag": 0,
+     "mild_flag": 0,
+     "mild_noflag": 27
+    },
+    "primitive_P_hist": {
+     "4": 97,
+     "5": 1,
+     "6": 27,
+     "8": 1
+    }
+   },
+   "q_mid_auc": 0.6418718532312573
+  },
+  "2": {
+   "auc": 0.8945590994371482,
+   "auc_ci_curve": [
+    0.8570676493814161,
+    0.9492334757476752
+   ],
+   "auc_ci_table": [
+    0.8477021133847702,
+    0.9428235294117647
+   ],
+   "gap_cluster": {
+    "exceed_distinct": 0,
+    "mild_total": 30,
+    "per_J": {
+     "128": {
+      "clean_n": 208,
+      "clean_q95": 3507022,
+      "exceed": 0,
+      "mild_n": 11
+     },
+     "256": {
+      "clean_n": 80,
+      "clean_q95": 6,
+      "exceed": 0,
+      "mild_n": 0
+     },
+     "64": {
+      "clean_n": 245,
+      "clean_q95": 3954707,
+      "exceed": 0,
+      "mild_n": 19
+     }
+    }
+   },
+   "hr_ci_curve": [
+    1.820065434767875,
+    2.430612115340983
+   ],
+   "hr_ci_table": [
+    1.85988309390449,
+    2.3208547183624852
+   ],
+   "hr_late": 2.0788397928849562,
+   "n_deep_excluded": 27,
+   "n_neg": 533,
+   "n_pos": 30,
+   "outcomes": {
+    "clean": 533,
+    "deep": 27,
+    "persistent_mild": 30
+   },
+   "period": {
+    "flag_counts": {
+     "clean_flag": 99,
+     "clean_noflag": 434,
+     "deep_flag": 27,
+     "deep_noflag": 0,
+     "mild_flag": 0,
+     "mild_noflag": 30
+    },
+    "primitive_P_hist": {
+     "4": 97,
+     "5": 1,
+     "6": 24,
+     "7": 1,
+     "8": 3
+    }
+   },
+   "q_mid_auc": 0.5871794871794872
+  }
+ },
+ "period_extension": {
+  "h_mid_mean_start0": 0.001354427192982456,
+  "h_mid_sd_start0": 0.0009648168695914583,
+  "iterations": 100,
+  "logit_beta_intercept_z_h_mid_period_flag": [
+   -3.5061529007715717,
+   1.1772402409110432,
+   -17.71867971160805
+  ],
+  "per_salt": {
+   "0": {
+    "delta_auc": 0.0,
+    "delta_ci_curve": [
+     0.0,
+     0.0
+    ],
+    "delta_ci_table": [
+     0.0,
+     0.0
+    ],
+    "h_mid_auc": 0.812352603735101,
+    "logit_auc": 0.812352603735101
+   },
+   "1": {
+    "delta_auc": 0.0,
+    "delta_ci_curve": [
+     0.0,
+     0.0
+    ],
+    "delta_ci_table": [
+     0.0,
+     0.0
+    ],
+    "h_mid_auc": 0.8223325746603214,
+    "logit_auc": 0.8223325746603214
+   },
+   "2": {
+    "delta_auc": 0.0,
+    "delta_ci_curve": [
+     0.0,
+     0.0
+    ],
+    "delta_ci_table": [
+     0.0,
+     0.0
+    ],
+    "h_mid_auc": 0.8945590994371482,
+    "logit_auc": 0.8945590994371482
+   }
+  }
+ },
+ "rows_input": 708,
+ "rows_output": 2124,
+ "runs_per_salt": 708,
+ "seeds": {
+  "salt1_const": "0x53414c545f323035",
+  "salt2_const": "0x53414c545f323036",
+  "start0_const": "0x5354415254"
+ },
+ "task": "T-2067",
+ "threshold_start0": {
+  "confusion": {
+   "0": {
+    "FN": 3,
+    "FP": 159,
+    "TN": 382,
+    "TP": 26
+   },
+   "1": {
+    "FN": 1,
+    "FP": 165,
+    "TN": 372,
+    "TP": 26
+   },
+   "2": {
+    "FN": 0,
+    "FP": 155,
+    "TN": 378,
+    "TP": 30
+   }
+  },
+  "rule": "h_mid >= threshold predicts persistent_mild; deep rows excluded",
+  "value": 0.001555375,
+  "youden_start0": 0.6026515392950476
+ },
+ "total_additions": 33984000000,
+ "validation": {
+  "fresh_triple_collisions": 0,
+  "runs": 2124,
+  "start0_a16_mismatches": 0,
+  "start0_checkpoint_checks": 708,
+  "start0_checkpoint_mismatches": 0
+ },
+ "verdict": {
+  "outcome": "supports",
+  "refute_reasons": [],
+  "rule": "supports iff both held-out salts on fresh rows have outcome-defined AUC>=0.75 with both curve and table cluster-CI lower bounds >0.65 and late HR CI lower bounds >1.0; refutes if either salt AUC CI includes 0.65, either late HR CI includes 1.0, or either held-out AUC <0.70.",
+  "support_each_salt": {
+   "1": true,
+   "2": true
+  }
+ }
+}
