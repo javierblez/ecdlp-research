@@ -1,0 +1,122 @@
+{
+ "A_list": [
+  117,
+  234,
+  351,
+  468
+ ],
+ "H_verdict": "supports",
+ "c2_list": [
+  0,
+  1,
+  0,
+  1
+ ],
+ "c3_list": [
+  20,
+  77,
+  20,
+  77
+ ],
+ "d_list": [
+  3,
+  3,
+  9,
+  6
+ ],
+ "extra_list": [
+  18,
+  75,
+  18,
+  75
+ ],
+ "extra_total": 186,
+ "frobenius_extra_closed_cells": 4,
+ "frobenius_overlift_closed_cells": 4,
+ "intersection_hists": [
+  {
+   "1": 18
+  },
+  {
+   "1": 63,
+   "2": 6
+  },
+  {
+   "1": 18
+  },
+  {
+   "1": 63,
+   "2": 6
+  }
+ ],
+ "k_list": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "named_discrepancies": [],
+ "no_peer_code_executed": true,
+ "no_sub_sqrt_claim": true,
+ "no_wallclock_claim": true,
+ "ok": true,
+ "orbit_counts": [
+  18,
+  69,
+  18,
+  69
+ ],
+ "orbit_size_hists": [
+  {
+   "24": 18
+  },
+  {
+   "12": 6,
+   "24": 63
+  },
+  {
+   "24": 18
+  },
+  {
+   "12": 6,
+   "24": 63
+  }
+ ],
+ "overlift_R_equals_79_pow": true,
+ "overlift_deg_gcd_list": [
+  3,
+  3,
+  9,
+  6
+ ],
+ "overlift_orbit_intersections_all_one": true,
+ "overlift_orbits_per_cell": 6,
+ "overlift_orbits_total": 24,
+ "overlift_pairs_per_cell": 6,
+ "overlift_positive_pairs_per_cell": 144,
+ "overlift_positive_pairs_total": 576,
+ "overlift_total": 24,
+ "overlift_v79_list": [
+  6,
+  6,
+  18,
+  12
+ ],
+ "p": 79,
+ "phi_list": [
+  72,
+  72,
+  216,
+  144
+ ],
+ "positive_pairs_total": 4032,
+ "unflagged_extra_total": 162,
+ "union_sizes": [
+  432,
+  1584,
+  432,
+  1584
+ ],
+ "universal_pairs_per_cell": 2,
+ "universal_total": 8
+}
