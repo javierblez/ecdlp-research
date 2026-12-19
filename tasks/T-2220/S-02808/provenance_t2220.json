@@ -1,0 +1,118 @@
+{
+ "bytes": 29715,
+ "cohorts": [
+  {
+   "J_counts": {
+    "128": 300,
+    "256": 300,
+    "32": 300,
+    "512": 300,
+    "64": 300
+   },
+   "cohort": "T-2147",
+   "l8_available": false,
+   "rows": 1500,
+   "salts": [
+    "start0",
+    "salt213",
+    "salt214"
+   ],
+   "source": "S-02735/T-2147"
+  },
+  {
+   "J_counts": {
+    "16": 300,
+    "32": 300,
+    "8": 300
+   },
+   "cohort": "T-2159",
+   "l8_available": true,
+   "rows": 900,
+   "salts": [
+    "start0",
+    "salt215",
+    "salt216"
+   ],
+   "source": "S-02753/T-2159"
+  },
+  {
+   "J_counts": {
+    "128": 300,
+    "256": 300,
+    "32": 300,
+    "512": 300,
+    "64": 300
+   },
+   "cohort": "T-2164",
+   "l8_available": false,
+   "rows": 1500,
+   "salts": [
+    "start0",
+    "salt215",
+    "salt216"
+   ],
+   "source": "S-02748/T-2164"
+  },
+  {
+   "J_counts": {
+    "16": 300,
+    "32": 300,
+    "64": 300,
+    "8": 300
+   },
+   "cohort": "T-2187",
+   "l8_available": false,
+   "rows": 1200,
+   "salts": [
+    "start0",
+    "salt139",
+    "salt140"
+   ],
+   "source": "S-02781/T-2187"
+  },
+  {
+   "J_counts": {
+    "16": 300,
+    "32": 300,
+    "64": 300,
+    "8": 300
+   },
+   "cohort": "T-2196",
+   "l8_available": true,
+   "rows": 1200,
+   "salts": [
+    "start0",
+    "salt219",
+    "salt220"
+   ],
+   "source": "S-02791/T-2196"
+  },
+  {
+   "J_counts": {
+    "128": 800,
+    "32": 800,
+    "64": 800
+   },
+   "cohort": "T-2186",
+   "l8_available": false,
+   "rows": 2400,
+   "salts": [
+    "start0",
+    "salt219",
+    "salt220",
+    "salt221",
+    "salt222",
+    "salt223",
+    "salt224",
+    "salt225"
+   ],
+   "source": "S-02783/T-2186"
+  }
+ ],
+ "layout": "8s magic + Q rows + 12 bytes/row: H J, I lag2_8m, I lag2_16m, B detP, B salt_code; l8 zeroed for packs not shipping lag2_8m",
+ "magic": "T2220DO1",
+ "pack": "rows_dataonly_2220.lzma.b85",
+ "rows": 8700,
+ "sha256": "af5cc1112b2fb6cd90d9af66966589c0c04faa1aaa078040be2caf15866d0c13",
+ "task": "T-2220"
+}
