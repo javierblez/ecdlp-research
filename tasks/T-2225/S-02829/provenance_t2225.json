@@ -1,0 +1,46 @@
+{
+ "bytes": 23060,
+ "columns": [
+  "J",
+  "lag2_16m",
+  "detP"
+ ],
+ "layout": "8s magic T2225DO1 + Q rows=8700 + 8 bytes/row: H J, I lag2_16m, B detP period, B pack_code; packs ordered as listed",
+ "magic": "T2225DO1",
+ "pack": "rows_dataonly_2225.lzma.b85",
+ "packs": [
+  {
+   "pack": "T-2147",
+   "rows": 1500,
+   "source": "S-02735/T-2147"
+  },
+  {
+   "pack": "T-2159",
+   "rows": 900,
+   "source": "S-02753/T-2159"
+  },
+  {
+   "pack": "T-2164",
+   "rows": 1500,
+   "source": "S-02748/T-2164"
+  },
+  {
+   "pack": "T-2187",
+   "rows": 1200,
+   "source": "S-02781/T-2187"
+  },
+  {
+   "pack": "T-2196",
+   "rows": 1200,
+   "source": "S-02791/T-2196"
+  },
+  {
+   "pack": "T-2186",
+   "rows": 2400,
+   "source": "S-02783/T-2186"
+  }
+ ],
+ "rows": 8700,
+ "sha256": "ee07dccafab25a70960e071851a52d82f7e10ded9044832928304888d01d0ecc",
+ "task": "T-2225"
+}
