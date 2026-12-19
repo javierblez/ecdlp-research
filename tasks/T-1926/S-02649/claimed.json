@@ -1,0 +1,10 @@
+{
+ "rows": 7680,
+ "cells": 48,
+ "slope_40_random_eg": -0.004274789037077296,
+ "slope_44_random_eg": 0.005405186492674336,
+ "slope_pool_both_eg": 0.003946774543576902,
+ "slope_44_random_sub": 0.005480803783595005,
+ "pair_compound_eg": 15,
+ "pair_compound_sub": 9
+}
