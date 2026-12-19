@@ -1,0 +1,302 @@
+{
+ "bootstrap": {
+  "ci": "percentile 2.5/97.5 with linear interpolation",
+  "reps": 2000,
+  "rng": "fresh random.Random(20261219) per (salt, scheme); K successive rng.randrange(K) draws per replicate",
+  "schemes": {
+   "curve": "20 curve clusters",
+   "table": "100 table-id clusters 40..139"
+  },
+  "seed": 20261219
+ },
+ "engine_validation": {
+  "rows_orig": 118,
+  "start0_checks": 708,
+  "start0_mismatches": 0
+ },
+ "model": "scalar-class G6 walk (not lab x_can engine); fresh 590 rows only",
+ "pre_registration": {
+  "composite": "C=0.5*(rank_590(h_mid_start0)+rank_590(h_mid_salt205)); ascending midranks; computed only from shipped T-2067 seed0/seed1 rows",
+  "fresh_rows": 590,
+  "frozen_scores_sha256": "57bfbdba89058197763193ba382669b19af206b2583b3bd151187409ef5b3345",
+  "target_salts": {
+   "salt207": "0x53414c545f323037",
+   "salt208": "0x53414c545f323038"
+  }
+ },
+ "salts": {
+  "salt207": {
+   "auc_C": 0.7560200346753997,
+   "auc_salt205_cross": 0.7118731137224684,
+   "auc_start0_cross": 0.7338663070699287,
+   "best_single_auc": 0.7338663070699287,
+   "ci_curve": {
+    "ci_C": [
+     0.6973734076537255,
+     0.8369129294957607
+    ],
+    "ci_diff_best": [
+     -0.06375198173563318,
+     0.03864588767192758
+    ],
+    "ci_diff_vs_salt205": [
+     -0.030818118160028864,
+     0.1342359963183754
+    ],
+    "ci_diff_vs_start0": [
+     -0.06063450406973541,
+     0.11270089980815749
+    ],
+    "ci_hr_late": [
+     1.889734123043454,
+     2.4327329681460643
+    ],
+    "ci_salt205": [
+     0.6178134026271178,
+     0.8091596976241313
+    ],
+    "ci_start0": [
+     0.6158422266506983,
+     0.8470631216944716
+    ]
+   },
+   "ci_table": {
+    "ci_C": [
+     0.6562809776070212,
+     0.8408630420326118
+    ],
+    "ci_diff_best": [
+     -0.051169629006151865,
+     0.038850862203591414
+    ],
+    "ci_diff_vs_salt205": [
+     -0.0370058315408738,
+     0.11560975351071112
+    ],
+    "ci_diff_vs_start0": [
+     -0.04380083620693307,
+     0.10658923357311369
+    ],
+    "ci_hr_late": [
+     1.832111207819119,
+     2.4125894643487054
+    ],
+    "ci_salt205": [
+     0.5983287935576365,
+     0.8261477880072797
+    ],
+    "ci_start0": [
+     0.6035183708532418,
+     0.842203967206586
+    ]
+   },
+   "diff_C_minus_best_single": 0.022153727605470963,
+   "diff_C_minus_salt205": 0.04414692095293127,
+   "diff_C_minus_start0": 0.022153727605470963,
+   "hr_late": 2.1107395280282666,
+   "n_clean": 537,
+   "n_deep": 24,
+   "n_mild": 29,
+   "refute_triggers": [
+    "table_CI_lower<=0.68",
+    "diff_best<0.03",
+    "table_diff_CI_lower<=0",
+    "curve_diff_CI_lower<=0"
+   ],
+   "start_const_hex": "0x53414c545f323037",
+   "supports_conditions_all_met": false,
+   "valid_reps": {
+    "curve": [
+     2000,
+     2000
+    ],
+    "table": [
+     2000,
+     2000
+    ]
+   }
+  },
+  "salt208": {
+   "auc_C": 0.7693577981651376,
+   "auc_salt205_cross": 0.7237798165137614,
+   "auc_start0_cross": 0.7270091743119266,
+   "best_single_auc": 0.7270091743119266,
+   "ci_curve": {
+    "ci_C": [
+     0.7100229748418992,
+     0.8302085738110454
+    ],
+    "ci_diff_best": [
+     -0.05644746797074888,
+     0.04767169919109153
+    ],
+    "ci_diff_vs_salt205": [
+     -0.04408288947978114,
+     0.12998537411225564
+    ],
+    "ci_diff_vs_start0": [
+     -0.04213795105877274,
+     0.14640710330628162
+    ],
+    "ci_hr_late": [
+     1.7531158523112786,
+     2.242309679601478
+    ],
+    "ci_salt205": [
+     0.6334199877378954,
+     0.825958703198553
+    ],
+    "ci_start0": [
+     0.5962145549291392,
+     0.8351731018771703
+    ]
+   },
+   "ci_table": {
+    "ci_C": [
+     0.6909421415498108,
+     0.8397517923756068
+    ],
+    "ci_diff_best": [
+     -0.05016311918482668,
+     0.05017895881882618
+    ],
+    "ci_diff_vs_salt205": [
+     -0.04171602894131296,
+     0.13231913010110283
+    ],
+    "ci_diff_vs_start0": [
+     -0.034261835330952124,
+     0.1226097636623483
+    ],
+    "ci_hr_late": [
+     1.7045457375180866,
+     2.241947085141437
+    ],
+    "ci_salt205": [
+     0.6088910734660069,
+     0.8288003015177525
+    ],
+    "ci_start0": [
+     0.5986319224353628,
+     0.8319120099905385
+    ]
+   },
+   "diff_C_minus_best_single": 0.04234862385321103,
+   "diff_C_minus_salt205": 0.045577981651376165,
+   "diff_C_minus_start0": 0.04234862385321103,
+   "hr_late": 1.9581568759350234,
+   "n_clean": 545,
+   "n_deep": 20,
+   "n_mild": 25,
+   "refute_triggers": [
+    "table_diff_CI_lower<=0",
+    "curve_diff_CI_lower<=0"
+   ],
+   "start_const_hex": "0x53414c545f323038",
+   "supports_conditions_all_met": false,
+   "valid_reps": {
+    "curve": [
+     2000,
+     2000
+    ],
+    "table": [
+     2000,
+     2000
+    ]
+   }
+  }
+ },
+ "summary": {
+  "207_auc_C": 0.756,
+  "207_auc_salt205": 0.7119,
+  "207_auc_start0": 0.7339,
+  "207_ci_curve_C": [
+   0.6974,
+   0.8369
+  ],
+  "207_ci_table_C": [
+   0.6563,
+   0.8409
+  ],
+  "207_diff_best": 0.0222,
+  "207_diff_best_ci_curve": [
+   -0.0638,
+   0.0386
+  ],
+  "207_diff_best_ci_table": [
+   -0.0512,
+   0.0389
+  ],
+  "207_hr_ci_curve": [
+   1.89,
+   2.433
+  ],
+  "207_hr_ci_table": [
+   1.832,
+   2.413
+  ],
+  "207_hr_late": 2.111,
+  "207_n_clean": 537,
+  "207_n_deep": 24,
+  "207_n_mild": 29,
+  "207_supports": false,
+  "208_auc_C": 0.7694,
+  "208_auc_salt205": 0.7238,
+  "208_auc_start0": 0.727,
+  "208_ci_curve_C": [
+   0.71,
+   0.8302
+  ],
+  "208_ci_table_C": [
+   0.6909,
+   0.8398
+  ],
+  "208_diff_best": 0.0423,
+  "208_diff_best_ci_curve": [
+   -0.0564,
+   0.0477
+  ],
+  "208_diff_best_ci_table": [
+   -0.0502,
+   0.0502
+  ],
+  "208_hr_ci_curve": [
+   1.753,
+   2.242
+  ],
+  "208_hr_ci_table": [
+   1.705,
+   2.242
+  ],
+  "208_hr_late": 1.958,
+  "208_n_clean": 545,
+  "208_n_deep": 20,
+  "208_n_mild": 25,
+  "208_supports": false,
+  "engine_start0_checks": 708,
+  "engine_start0_mismatches": 0,
+  "fresh_rows_per_salt": 590,
+  "ok": true,
+  "target_runs": 1180,
+  "task": "T-2090",
+  "verdict": "refutes"
+ },
+ "task": "T-2090",
+ "verdict": {
+  "outcome": "refutes",
+  "refute_reasons": [
+   "salt207:table_CI_lower<=0.68",
+   "salt207:diff_best<0.03",
+   "salt207:table_diff_CI_lower<=0",
+   "salt207:curve_diff_CI_lower<=0",
+   "salt208:table_diff_CI_lower<=0",
+   "salt208:curve_diff_CI_lower<=0"
+  ],
+  "rule": "supports iff both target salts have C AUC>=0.78, both table and curve cluster CI lower bounds >0.68, and improvement over the better single-source cross-salt AUC >=0.03 with both paired-bootstrap CI lower bounds >0; refutes if in either target salt C AUC<0.75, either cluster CI lower bound <=0.68, or improvement <0.03 or its CI lower bound <=0",
+  "support_by_salt": {
+   "salt207": false,
+   "salt208": false
+  },
+  "support_conditions_met_both_salts": false
+ }
+}

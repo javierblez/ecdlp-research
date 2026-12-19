@@ -1,0 +1,24 @@
+{
+ "task": "T-2090",
+ "frozen_at_utc": "2026-12-19T18:33:49Z",
+ "definition": {
+  "fresh_rows": 590,
+  "fresh_idx": "118..707 in inputs2067.tsv (origin=fresh)",
+  "source_A": "shipped T-2067 seed 0 (start0) rows, all 590 fresh rows",
+  "source_B": "shipped T-2067 seed 1 (salt205) rows, all 590 fresh rows",
+  "h_mid": "(sum(lag2_w[4..7]))/4e6 = (lag2_8m - lag2_4m)/4e6",
+  "rank_590": "ascending rank 1..590 over the 590 fresh rows; ties get the mean of occupied ranks (midrank)",
+  "C": "0.5*(rank_590(h_mid_start0) + rank_590(h_mid_salt205))",
+  "target_salts": {
+   "salt207": "0x53414c545f323037",
+   "salt208": "0x53414c545f323038"
+  },
+  "note": "No target-salt (207/208) data entered this freeze. Target runs were not started before this file was written."
+ },
+ "source_descriptive": {
+  "hm_start0_distinct_values": 456,
+  "hm_start0_rows_in_tie_groups": 150,
+  "C_distinct_values": 435,
+  "n_rows": 590
+ }
+}
