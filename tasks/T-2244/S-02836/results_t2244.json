@@ -1,0 +1,99 @@
+{
+ "H_verdict": "supports",
+ "S_1979": [
+  989,
+  1978
+ ],
+ "all_257_nonempty_S": true,
+ "clean180_min_range": [
+  181,
+  989
+ ],
+ "clean_controls_A180": 58,
+ "divisor_checks_A_ge_2": 3011,
+ "divisor_checks_A_ge_3": 2754,
+ "exc180_min_le_180": 196,
+ "exc180_split_orders_total": 1148,
+ "exception_primes_A180": 199,
+ "max_min_primes": [
+  1979
+ ],
+ "max_min_split_order": 989,
+ "named_discrepancies": [
+  "task text says 'every divisor A>=3 of p-1 (3,011 divisor cells)'; 3,011 is the count for A>=2 (2,754 cells have A>=3; A=2 contributes 257 cells), and A=2 is never exception so all S(p), split-order counts and listed non-exception divisor lists (which include 2) are unaffected"
+ ],
+ "no_peer_code_executed": true,
+ "no_sub_sqrt_claim": true,
+ "no_wallclock_claim": true,
+ "ok": true,
+ "p_minus_1_exception_all_257": true,
+ "p_range": [
+  201,
+  2000
+ ],
+ "primes": 257,
+ "primes_min_gt_180_count": 61,
+ "primes_min_gt_180_equals_clean_plus_special": true,
+ "special_S": {
+  "1087": [
+   181,
+   362,
+   543,
+   1086
+  ],
+  "1181": [
+   236,
+   295,
+   590,
+   1180
+  ],
+  "1427": [
+   713,
+   1426
+  ]
+ },
+ "special_above_180": [
+  1087,
+  1181,
+  1427
+ ],
+ "special_c3_total": 4889,
+ "special_cells_certified": 25,
+ "special_extra_total": 4881,
+ "special_gcd_hist": {
+  "1": 3048,
+  "2": 1500,
+  "3": 216,
+  "4": 99,
+  "6": 18
+ },
+ "special_min": {
+  "1087": 181,
+  "1181": 236,
+  "1427": 713
+ },
+ "special_non_exception_divisors": {
+  "1087": [
+   2,
+   3,
+   6
+  ],
+  "1181": [
+   2,
+   4,
+   5,
+   10,
+   20,
+   59,
+   118
+  ],
+  "1427": [
+   2,
+   23,
+   31,
+   46,
+   62
+  ]
+ },
+ "split_exception_orders_total": 1322
+}
