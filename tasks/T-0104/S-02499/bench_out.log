@@ -1,0 +1,4 @@
+{"k": 20, "r_bits": 21, "trials": 20, "mean_plain_ops": 6203, "mean_auto_ops": 17893, "median_plain": 4590, "median_auto": 16742, "ratio_medians": 0.274, "speedup_mean": 0.347, "sqrt6": 2.449, "wall_s": 15.4}
+{"k": 24, "r_bits": 24, "trials": 20, "mean_plain_ops": 23924, "mean_auto_ops": 190913, "median_plain": 18588, "median_auto": 181050, "ratio_medians": 0.103, "speedup_mean": 0.125, "sqrt6": 2.449, "wall_s": 149.6}
+{"k": 28, "error": "fail"}
+{"k": 36, "error": "fail"}
