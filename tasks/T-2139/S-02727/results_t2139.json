@@ -1,0 +1,209 @@
+{
+ "A_max": 800,
+ "A_min": 3,
+ "H_verdict": "supports",
+ "T2128_A200_comparison": {
+  "actual_extra_pairs": 174,
+  "cells": 166,
+  "overlift_cells": 0,
+  "overlift_pairs": 0
+ },
+ "actual_extra_pairs": 1728,
+ "actual_per_orbit_hist": {
+  "1": 1140,
+  "2": 189,
+  "5": 42
+ },
+ "c2_matches_char0": 290,
+ "c3_total": 1888,
+ "cells_scanned": 290,
+ "degree4_T2122_comparison": {
+  "actual_extra_pairs": 924,
+  "cells": 652,
+  "overlift_cells": 0
+ },
+ "exception_cells": 64,
+ "frobenius_extra_closed_cells": 64,
+ "gcd_degree_hist": {
+  "10": 642,
+  "20": 246,
+  "25": 3,
+  "30": 6,
+  "40": 6,
+  "5": 807,
+  "50": 3,
+  "60": 12,
+  "70": 3
+ },
+ "max_gcd_degree": 70,
+ "no_peer_code_executed": true,
+ "no_sub_sqrt_claim": true,
+ "no_wallclock_claim": true,
+ "ok": true,
+ "orbit_size_hist": {
+  "12": 87,
+  "140": 6,
+  "16": 177,
+  "18": 48,
+  "2": 6,
+  "20": 108,
+  "22": 39,
+  "24": 252,
+  "28": 54,
+  "32": 27,
+  "4": 27,
+  "40": 201,
+  "48": 132,
+  "6": 18,
+  "700": 36,
+  "72": 36,
+  "8": 117
+ },
+ "overlift_actual_pairs": 12,
+ "overlift_cell_count": 1,
+ "overlift_cells": [
+  [
+   638,
+   59
+  ]
+ ],
+ "overlift_list": [
+  [
+   638,
+   59,
+   99,
+   396,
+   10
+  ],
+  [
+   638,
+   59,
+   121,
+   297,
+   10
+  ],
+  [
+   638,
+   59,
+   143,
+   99,
+   10
+  ],
+  [
+   638,
+   59,
+   220,
+   121,
+   10
+  ],
+  [
+   638,
+   59,
+   242,
+   539,
+   10
+  ],
+  [
+   638,
+   59,
+   297,
+   220,
+   10
+  ],
+  [
+   638,
+   59,
+   341,
+   517,
+   10
+  ],
+  [
+   638,
+   59,
+   396,
+   143,
+   10
+  ],
+  [
+   638,
+   59,
+   418,
+   341,
+   10
+  ],
+  [
+   638,
+   59,
+   495,
+   242,
+   10
+  ],
+  [
+   638,
+   59,
+   517,
+   418,
+   10
+  ],
+  [
+   638,
+   59,
+   539,
+   495,
+   10
+  ]
+ ],
+ "p_range": [
+  5,
+  200
+ ],
+ "positive_cell_638_59": {
+  "A": 638,
+  "actual_per_orbit_hist": {
+   "1": 33,
+   "2": 12
+  },
+  "c3": 57,
+  "extra": 57,
+  "gcd_hist": {
+   "10": 33,
+   "20": 24
+  },
+  "max_gcd_degree": 20,
+  "n_orbits": 45,
+  "orbit_size_hist": {
+   "28": 45
+  },
+  "over": 12,
+  "over_common_roots_mod_p2_zero": [
+   10
+  ],
+  "over_common_roots_mod_p3_zero": [
+   0
+  ],
+  "over_gcd_values": [
+   10
+  ],
+  "over_orbit_actual_hist": {
+   "1": 12
+  },
+  "over_orbit_count": 12,
+  "over_orbit_size_hist": {
+   "28": 12
+  },
+  "over_pairs_frobenius_fixed": 12,
+  "over_vp_values": [
+   20
+  ],
+  "p": 59,
+  "positive_pairs_total": 1260
+ },
+ "positive_pairs_total": 60354,
+ "quintic_fields": 32,
+ "ratio_law_counterexamples": [],
+ "ratio_law_pairs_tested": 12,
+ "ratio_law_verdict": "supports",
+ "total_orbits_hit": 1371,
+ "universal_cells": 80,
+ "universal_pairs_present": 160
+}
