@@ -1,0 +1,56 @@
+{
+ "arithmetic_note": "Task text says 100 specs/J x 4 J x 4 salts = 2,000 runs, but that product is 1,600. To meet the stated 2,000-run total and expected rates while keeping 100 specs/J (5/curve/J), five salts (start0 + salt247..salt250) were run (2,000 runs); the specified 4-salt subset (start0+salt247..249, 1,600 runs) is also reported.",
+ "bytes": 21025,
+ "dataonly": true,
+ "engine": {
+  "checkpoint_validation": "708/708 numeric comparisons match t2037_s0_checkpoints.csv on orig118.tsv x start0",
+  "runner": "rustc --edition 2021 -O -C opt-level=3 -C codegen-units=1 -C target-cpu=native g6_t2251.rs -o g6_t2251.exe",
+  "source": "g6_t2251.rs"
+ },
+ "grid": {
+  "J": [
+   8,
+   16,
+   32,
+   64
+  ],
+  "additions_per_run": 16000000,
+  "curves": 20,
+  "runs": 2000,
+  "salts_count": 5,
+  "specs": 400,
+  "specs_per_J": 100,
+  "specs_per_curve_per_J": 5,
+  "table_blocks": {
+   "16": [
+    5840,
+    5939
+   ],
+   "32": [
+    5940,
+    6039
+   ],
+   "64": [
+    6040,
+    6139
+   ],
+   "8": [
+    5740,
+    5839
+   ]
+  },
+  "table_formula": "table=base_J+5*curve+k, k=0..4"
+ },
+ "layout": "8s magic + Q rows=2000 + 24 bytes/row: B salt_code, B J, B curve, H table, B detP_P, I lag2_16m, B m, I cap, I dets, I prod, B class(0 clean,1 mild,2 deep)",
+ "magic": "T2251P01",
+ "rows": 2000,
+ "salts": [
+  "start0",
+  "salt247",
+  "salt248",
+  "salt249",
+  "salt250"
+ ],
+ "sha256": "21546fc1def73037debf2a5ec6aeddb4c5d776211a47a2a8021a734c257c2d6f",
+ "task": "T-2251"
+}
