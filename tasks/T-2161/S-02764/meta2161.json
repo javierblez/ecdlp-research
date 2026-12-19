@@ -1,0 +1,55 @@
+{
+  "task": "T-2161",
+  "grid": {
+    "k": [
+      24,
+      28,
+      32
+    ],
+    "curves_per_k": 20,
+    "J": [
+      1,
+      4,
+      16
+    ],
+    "T": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "u": [
+      0.0625,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "x_log2_u": [
+      -4,
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "seeds": [
+      2000,
+      2019
+    ],
+    "seeds_per_curve": 20,
+    "n_per_u": 400,
+    "cap_mult": 20.0,
+    "W": 64,
+    "rows": 86400,
+    "solved_verified": 67556
+  },
+  "packed": {
+    "file": "rows_solved_2161.lzma.b85",
+    "bytes": 3305,
+    "sha256": "1d115d658024d199acb02f8e4e0a268a3298aceae2c4780cca50a8d97218e95a",
+    "layout": "8s magic T2161B01 + Q rows=86400 + 10800-byte bitstream (LSB-first); order cell_idx 0..35 (k asc, J asc, T asc), cidx 0..19, ri 0..5, seed 2000..2019; bit=1 iff solved and verified [n]P=Q"
+  },
+  "curves_file_sha256": "2a4cabbc4f04b32243cf13f815316012cd00c828756b0d0e54e3cfeb30c2c7ed"
+}
