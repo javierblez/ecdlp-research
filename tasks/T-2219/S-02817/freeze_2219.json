@@ -1,0 +1,51 @@
+{
+ "task": "T-2219",
+ "preregistered_at_utc": "2026-12-19T22:15:40.355636+00:00",
+ "design": {
+  "curves": 20,
+  "fresh_rows_per_J": 100,
+  "J": [
+   8,
+   16,
+   32,
+   64
+  ],
+  "table_blocks": {
+   "8": [
+    3040,
+    3139
+   ],
+   "16": [
+    3140,
+    3239
+   ],
+   "32": [
+    3240,
+    3339
+   ],
+   "64": [
+    3340,
+    3439
+   ]
+  },
+  "assignment": "table=base+5*curve+k",
+  "salts": {
+   "223": "0x53414c545f323233",
+   "224": "0x53414c545f323234",
+   "225": "0x53414c545f323235",
+   "226": "0x53414c545f323236",
+   "227": "0x53414c545f323237",
+   "228": "0x53414c545f323238",
+   "229": "0x53414c545f323239",
+   "230": "0x53414c545f323330"
+  },
+  "additions": 16000000,
+  "primary_runs": 3200,
+  "task_text_arithmetic_note": "4 J x100 rows x8 salts = 3200 primary runs; full pre-registered grid is a superset of the 2400 parenthetical."
+ },
+ "inputs2219_sha256": "0f89daf58a4bda5cc79bf57e4a522e52f2c324293141831129cb214c895e8c6a",
+ "fresh_idx_range": [
+  3720,
+  4119
+ ]
+}
