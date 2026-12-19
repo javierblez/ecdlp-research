@@ -1,0 +1,58 @@
+{
+ "task": "T-2207",
+ "scope": "prime-A degree-3 over-lift census p<=10000,A<=300000",
+ "segments": [
+  {
+   "range": "p<=7000,A<=100000",
+   "cells": 1634,
+   "overlift_cells": 10
+  },
+  {
+   "range": "p in(7000,8000],A<=100000",
+   "cells": 186,
+   "overlift_cells": 0
+  },
+  {
+   "range": "p in(8000,10000],A<=100000",
+   "cells": 383,
+   "overlift_cells": 0
+  },
+  {
+   "range": "p<=3000,A in(100000,300000]",
+   "cells": 35,
+   "overlift_cells": 3
+  },
+  {
+   "range": "p in(3000,5000],A in(100000,300000]",
+   "cells": 21,
+   "overlift_cells": 0
+  },
+  {
+   "range": "p in(5000,7000],A in(100000,300000]",
+   "cells": 22,
+   "overlift_cells": 0
+  },
+  {
+   "range": "p in(7000,10000],A in(100000,300000]",
+   "cells": 31,
+   "overlift_cells": 0
+  }
+ ],
+ "total_cells": 2312,
+ "total_overlift_cells": 13,
+ "overlift_A_list": [
+  307,
+  409,
+  1093,
+  3169,
+  5419,
+  10303,
+  11317,
+  32611,
+  77023,
+  91801,
+  142591,
+  145417,
+  158071
+ ]
+}
