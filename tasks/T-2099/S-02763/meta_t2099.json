@@ -1,0 +1,78 @@
+{
+  "task": "T-2099",
+  "grid": {
+    "k": [
+      24,
+      28,
+      32
+    ],
+    "curves_per_k": 25,
+    "J": [
+      1,
+      4,
+      16
+    ],
+    "T": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "u": [
+      0.0625,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "x_log2_u": [
+      -4,
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "dp_offsets": [
+      -4,
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "seeds_per_curve_cell": 80,
+    "cap_formula": "round(20 * sqrt(pi * r / 2))",
+    "W_table": 64,
+    "dp_predicate": "(x & ((1 << (k/2 + off)) - 1)) == 0",
+    "timeout_formula": "since_dp >= T * (1 << (k/2 + off))",
+    "rng_domain_sep": "SplitMix64('T2099GEM', k, cid, J, T, ui, seed)"
+  },
+  "totals": {
+    "curves": 75,
+    "cells": 36,
+    "runs": 432000,
+    "solved_verified": 338717,
+    "total_steps": 104318116530,
+    "total_timeouts": 740917,
+    "verify_mismatches": 0
+  },
+  "packing": {
+    "rows_solved_order": "cell (ki*12+ji*4+ti) asc, cid (0..24) asc, ui (0..5) asc, seed (0..79) asc; LSB-first",
+    "rows_solved_raw_bytes": 54000,
+    "rows_solved_sha256": "b83e471e10d0915f673c204f476c1d6c05ee2b691d5535633a6d3d01b26302ac",
+    "cell_stats_format": "5400 records of struct('<HQI', solved, steps, timeouts) in order (cell, cid, ui)",
+    "cell_stats_sha256": "8105f7c48bcadfff71dabb420003a4eaf515fe13e1f6fc135fdb35c184bb5f8d"
+  },
+  "bootstrap": {
+    "B_ci": 400,
+    "B_gof": 300,
+    "seed_ci_base": 2099000,
+    "seed_gof_bin_log_base": 3099000,
+    "seed_gof_bb_log_base": 4099000,
+    "seed_gof_bin_rich_base": 5099000,
+    "seed_gof_bb_rich_base": 6099000,
+    "seed_pooled_ci": 7099000
+  }
+}
