@@ -1,0 +1,154 @@
+{
+ "bytes": 61900,
+ "layout": "8s magic + Q rows=8700 + 18 bytes/row: B pack_code, H row_pos, H J, B curve, H table, I lag2_16m, I lag2_8m, B detP, B salt_code",
+ "magic": "T2253DO1",
+ "pack": "rows_dataonly_2253.lzma.b85",
+ "packs": [
+  {
+   "J": [
+    32,
+    64,
+    128,
+    256,
+    512
+   ],
+   "pack": "T-2147",
+   "rows": 1500,
+   "salts": [
+    "start0",
+    "salt213",
+    "salt214"
+   ],
+   "source": "S-02735/T-2147",
+   "table_residues": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "J": [
+    8,
+    16,
+    32
+   ],
+   "pack": "T-2159",
+   "rows": 900,
+   "salts": [
+    "start0",
+    "salt215",
+    "salt216"
+   ],
+   "source": "S-02753/T-2159",
+   "table_residues": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "J": [
+    32,
+    64,
+    128,
+    256,
+    512
+   ],
+   "pack": "T-2164",
+   "rows": 1500,
+   "salts": [
+    "start0",
+    "salt215",
+    "salt216"
+   ],
+   "source": "S-02748/T-2164",
+   "table_residues": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "J": [
+    8,
+    16,
+    32,
+    64
+   ],
+   "pack": "T-2187",
+   "rows": 1200,
+   "salts": [
+    "start0",
+    "salt139",
+    "salt140"
+   ],
+   "source": "S-02781/T-2187",
+   "table_residues": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "J": [
+    8,
+    16,
+    32,
+    64
+   ],
+   "pack": "T-2196",
+   "rows": 1200,
+   "salts": [
+    "start0",
+    "salt219",
+    "salt220"
+   ],
+   "source": "S-02791/T-2196",
+   "table_residues": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "J": [
+    32,
+    64,
+    128
+   ],
+   "pack": "T-2186",
+   "rows": 2400,
+   "salts": [
+    "start0",
+    "salt219",
+    "salt220",
+    "salt221",
+    "salt222",
+    "salt223",
+    "salt224",
+    "salt225"
+   ],
+   "source": "S-02783/T-2186",
+   "table_residues": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "rows": 8700,
+ "sha256": "2c1065915e3776e672f86fb62f506284fcc909dc1b0eb179c7abf91aa9c19344",
+ "task": "T-2253"
+}
