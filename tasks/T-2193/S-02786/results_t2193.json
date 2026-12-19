@@ -1,0 +1,184 @@
+{
+ "A_range": [
+  3,
+  400
+ ],
+ "H_verdict": "supports",
+ "actual_extra_pairs": 3513,
+ "c2_matches_char0": 931,
+ "c3_total": 4291,
+ "cell_240_11_inter_hist": {
+  "1": 9,
+  "2": 48,
+  "4": 3
+ },
+ "cell_240_11_orbit_count": 60,
+ "cell_240_11_size_hist": {
+  "16": 12,
+  "32": 39,
+  "4": 9
+ },
+ "cell_240_11_union_size": 1476,
+ "cells": 931,
+ "exception_cells": 185,
+ "extra_per_cell_hist": {
+  "0": 746,
+  "117": 1,
+  "12": 24,
+  "15": 10,
+  "153": 1,
+  "165": 1,
+  "18": 17,
+  "21": 7,
+  "24": 1,
+  "27": 4,
+  "3": 26,
+  "30": 2,
+  "33": 6,
+  "36": 3,
+  "39": 3,
+  "45": 4,
+  "51": 2,
+  "57": 2,
+  "6": 48,
+  "63": 3,
+  "69": 2,
+  "78": 1,
+  "87": 1,
+  "9": 14,
+  "93": 1,
+  "99": 1
+ },
+ "frobenius_all_cells_closed": 931,
+ "frobenius_exception_closed": 185,
+ "gcd_degree_hist": {
+  "12": 78,
+  "16": 216,
+  "20": 21,
+  "24": 54,
+  "28": 3,
+  "32": 24,
+  "36": 6,
+  "4": 1806,
+  "40": 12,
+  "48": 6,
+  "60": 3,
+  "8": 1284
+ },
+ "inheritance": {
+  "K": 4,
+  "base_A": 60,
+  "base_R": "14641",
+  "base_d": 2,
+  "base_deg_gcd": 2,
+  "base_overlift_pairs": 6,
+  "base_p": 11,
+  "base_phi": 16,
+  "base_v11": 4,
+  "inherited": true,
+  "primitive_degree4_overlift_cells": 0,
+  "target_A": 240,
+  "target_R": "45949729863572161",
+  "target_deg_gcd": 8,
+  "target_v11": 16
+ },
+ "max_gcd_degree": 60,
+ "no_peer_code_executed": true,
+ "no_sub_sqrt_claim": true,
+ "no_wallclock_claim": true,
+ "ok": true,
+ "overlift_R": "45949729863572161",
+ "overlift_R_equals_11_16": true,
+ "overlift_actual_pairs": 6,
+ "overlift_cell_count": 1,
+ "overlift_cells": [
+  [
+   240,
+   11
+  ]
+ ],
+ "overlift_deg_gcd": [
+  8,
+  8,
+  8,
+  8,
+  8,
+  8
+ ],
+ "overlift_orbit_intersection": 2,
+ "overlift_orbit_size": 16,
+ "overlift_orbits": 3,
+ "overlift_pairs_canonical": [
+  [
+   40,
+   148
+  ],
+  [
+   52,
+   40
+  ],
+  [
+   92,
+   200
+  ],
+  [
+   148,
+   52
+  ],
+  [
+   188,
+   92
+  ],
+  [
+   200,
+   188
+  ]
+ ],
+ "overlift_pairs_predicted": [
+  [
+   28,
+   172
+  ],
+  [
+   40,
+   28
+  ],
+  [
+   68,
+   212
+  ],
+  [
+   172,
+   40
+  ],
+  [
+   200,
+   68
+  ],
+  [
+   212,
+   200
+  ]
+ ],
+ "overlift_v11": [
+  16,
+  16,
+  16,
+  16,
+  16,
+  16
+ ],
+ "p_range": [
+  5,
+  200
+ ],
+ "positive_overlift_pairs": 48,
+ "primes": 44,
+ "root_align_u": 31,
+ "root_convention_note": "H pair list is the flagged set at conjugate primitive root g^31 of the canonical root; canonical root gives root-conjugate list; both lists lie in the same 3 size-16 U_A orbits with identical laws",
+ "unflagged_all_flags_zero": true,
+ "unflagged_exact_vp_equals_gcd": true,
+ "unflagged_extra_pairs": 3507,
+ "universal_cells": 389,
+ "universal_pairs_present": 778
+}
