@@ -1,0 +1,45 @@
+{
+ "curves_file": "curves_2099.txt",
+ "curves_sha256": "2a4cabbc4f04b32243cf13f815316012cd00c828756b0d0e54e3cfeb30c2c7ed",
+ "dataonly_packs": {
+  "rows_solved_2099.lzma.b85": "f89ac2629211d615b6955de2d9c8772a8cf970fe28669484d9aa1b90ae4cbe43",
+  "rows_solved_2153.lzma.b85": "aa71d268988627ea81d6dec5f2177a0dc96d376c13faec7499d11eac8b7f49a4"
+ },
+ "engine_sha256": "be2044b8afa671ed472cec70f5ebee3e58df4a507b7848ee65b00ea62569b9bf",
+ "engine_source": "engine_2195.rs",
+ "fresh_grid": {
+  "J": 1,
+  "T": 8,
+  "W": 64,
+  "arms": 1,
+  "cap_mult": 20.0,
+  "curves": 20,
+  "k": 32,
+  "n_per_u": 1600,
+  "rows": 9600,
+  "seeds": [
+   3000,
+   3079
+  ],
+  "seeds_per_curve": 80,
+  "solved_verified": 6541,
+  "u": [
+   0.0625,
+   0.25,
+   0.5,
+   1.0,
+   2.0,
+   4.0
+  ]
+ },
+ "model": "timeout DP-rho scalar walk on 24/28/32-bit j=0 prime-order curves; W=64 shared increment table; J walkers; u in {1/16,1/4,1/2,1,2,4}; cap B=20*sqrt(pi*r/2); T=8 timeout in spacing units",
+ "packed": {
+  "bytes": 1030,
+  "file": "rows_solved_2195.lzma.b85",
+  "layout": "8s magic T2195B01 + Q rows=9600 + LSB-first bits; order cidx 0..19, ri 0..5, seed 3000..3079; bit=1 iff solved and verified [n]P=Q",
+  "sha256": "4aa5262ceafd35525419c8a5122ea887a0d0bde9e7fedd810e0a39666d19a0b2"
+ },
+ "runtime_s": 106.7,
+ "task": "T-2195",
+ "threads": 16
+}
