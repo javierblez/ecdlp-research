@@ -1,0 +1,54 @@
+{
+ "task": "T-2099",
+ "grid": {
+  "k": [
+   24,
+   28,
+   32
+  ],
+  "curves_per_k": 20,
+  "J": [
+   1,
+   4,
+   16
+  ],
+  "T": [
+   1,
+   4,
+   8,
+   16
+  ],
+  "u": [
+   0.0625,
+   0.25,
+   0.5,
+   1,
+   2,
+   4
+  ],
+  "x_log2_u": [
+   -4,
+   -2,
+   -1,
+   0,
+   1,
+   2
+  ],
+  "seeds": [
+   1000,
+   1019
+  ],
+  "seeds_per_curve": 20,
+  "cap_mult": 20.0,
+  "W": 64,
+  "J_increment_table": 64,
+  "rows": 86400
+ },
+ "packed": {
+  "file": "rows_solved_2099.lzma.b85",
+  "bytes": 3265,
+  "sha256": "f89ac2629211d615b6955de2d9c8772a8cf970fe28669484d9aa1b90ae4cbe43",
+  "layout": "8s magic T2099B01 + Q rows=86400 + 10800-byte bitstream; order J asc, T asc, curve gid asc, ri (u) asc, seed 1000..1019; bit=1 iff solved and verified [k]P=Q"
+ },
+ "curves_file_sha256": "2a4cabbc4f04b32243cf13f815316012cd00c828756b0d0e54e3cfeb30c2c7ed"
+}
