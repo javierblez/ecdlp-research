@@ -1,0 +1,159 @@
+{
+ "H_verdict": "supports",
+ "T2117_p201_2000_comparison": {
+  "cells": 12593,
+  "clean_controls": 197,
+  "clean_list_match": true,
+  "exception_cells": 83,
+  "exception_primes": 60,
+  "exception_sets_match": true,
+  "primes": 257
+ },
+ "actual_extra_pairs": 195,
+ "all_exception_cells_d1": true,
+ "all_exception_primes_have_split_witness": true,
+ "c3_total": 213,
+ "cells": 45374,
+ "cells_with_3divA": 9,
+ "clean_controls_count": 898,
+ "clean_controls_sha256": "93408f663c6eea6e55faa1a3a5f3d70a7433603ca3577ad6dbe25c75037b95f3",
+ "counterexamples": [],
+ "exception_cells": 36,
+ "exception_orders_count": 21,
+ "exception_primes": [
+  2113,
+  2269,
+  2333,
+  2347,
+  2731,
+  2789,
+  3109,
+  3257,
+  3313,
+  3511,
+  3527,
+  3571,
+  3851,
+  4051,
+  4357,
+  4651,
+  5419,
+  5531,
+  5801,
+  5881,
+  6101,
+  6263,
+  6481,
+  7193,
+  8191,
+  8461,
+  9091,
+  9349
+ ],
+ "exception_primes_count": 28,
+ "exception_sets_by_A": {
+  "13": [
+   2731
+  ],
+  "21": [
+   5419
+  ],
+  "25": [
+   4051,
+   4651
+  ],
+  "26": [
+   2731,
+   8191
+  ],
+  "29": [
+   5801,
+   7193
+  ],
+  "31": [
+   6263
+  ],
+  "33": [
+   4357
+  ],
+  "34": [
+   3571
+  ],
+  "35": [
+   5531
+  ],
+  "37": [
+   3109
+  ],
+  "38": [
+   9349
+  ],
+  "39": [
+   2731
+  ],
+  "41": [
+   2789,
+   3527
+  ],
+  "42": [
+   2269,
+   5419
+  ],
+  "44": [
+   2113,
+   2333,
+   3257,
+   4357
+  ],
+  "45": [
+   3511,
+   4051,
+   9091
+  ],
+  "46": [
+   2347,
+   3313
+  ],
+  "47": [
+   8461
+  ],
+  "48": [
+   6481
+  ],
+  "49": [
+   5881
+  ],
+  "50": [
+   3851,
+   4051,
+   4651,
+   5801,
+   6101
+  ]
+ },
+ "law_pairs_ok": 195,
+ "max_vp2_cells": [
+  [
+   39,
+   2731,
+   2
+  ]
+ ],
+ "named_discrepancies": [
+  "task description sentence says 36 exception cells across 19 orders, but its own explicit per-order list and the fresh scan have 21 nonempty exception orders (36 cells); all per-order sets, cells, primes and clean-control counts match exactly"
+ ],
+ "no_peer_code_executed": true,
+ "no_sub_sqrt_claim": true,
+ "no_wallclock_claim": true,
+ "ok": true,
+ "orders": 49,
+ "overlift_pairs": 0,
+ "p_hi": 10000,
+ "p_lo": 2001,
+ "primes": 926,
+ "universal_pairs_present": 18,
+ "vp_hist": {
+  "1": 192,
+  "2": 3
+ }
+}
