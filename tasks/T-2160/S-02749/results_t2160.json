@@ -1,0 +1,128 @@
+{
+ "A_list": [
+  60,
+  120,
+  180,
+  240,
+  300,
+  360,
+  420,
+  480,
+  540,
+  600
+ ],
+ "H_verdict": "supports",
+ "c3_list": [
+  29,
+  119,
+  29,
+  119,
+  29,
+  119,
+  29,
+  119,
+  29,
+  119
+ ],
+ "cell_240_11": {
+  "R": "11^16",
+  "d": 4,
+  "deg_gcd": 8,
+  "overlift_pairs": 6,
+  "v11": 16
+ },
+ "d_list": [
+  2,
+  2,
+  6,
+  4,
+  10,
+  6,
+  6,
+  8,
+  18,
+  10
+ ],
+ "extra_list": [
+  27,
+  117,
+  27,
+  117,
+  27,
+  117,
+  27,
+  117,
+  27,
+  117
+ ],
+ "extra_total": 720,
+ "frobenius_extra_closed_cells": 10,
+ "m_range": [
+  1,
+  10
+ ],
+ "named_discrepancies": [
+  "task/H/criterion text says 'all other 714 extra pairs' but 720 extra - 60 over-lift = 660 unflagged pairs; all 660 have local lift flag 0 and exact v_11=deg gcd"
+ ],
+ "no_peer_code_executed": true,
+ "no_sub_sqrt_claim": true,
+ "no_wallclock_claim": true,
+ "ok": true,
+ "orbit_size_hist_even": {
+  "16": 12,
+  "32": 39,
+  "4": 9
+ },
+ "orbit_size_hist_odd": {
+  "16": 9,
+  "4": 9
+ },
+ "overlift_R_equals_11_pow": true,
+ "overlift_deg_gcd_list": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  12,
+  16,
+  18,
+  20
+ ],
+ "overlift_orbits_per_cell": 3,
+ "overlift_orbits_total": 30,
+ "overlift_pairs_per_cell": 6,
+ "overlift_total": 60,
+ "overlift_v11_list": [
+  4,
+  8,
+  12,
+  16,
+  20,
+  24,
+  24,
+  32,
+  36,
+  40
+ ],
+ "p": 11,
+ "phi_list": [
+  16,
+  32,
+  48,
+  64,
+  80,
+  96,
+  96,
+  128,
+  144,
+  160
+ ],
+ "positive_pairs_total": 8280,
+ "positive_pairs_total_even_cell": 1476,
+ "positive_pairs_total_odd_cell": 180,
+ "unflagged_extra_total": 660,
+ "universal_pairs_per_cell": 2,
+ "universal_total": 20
+}
