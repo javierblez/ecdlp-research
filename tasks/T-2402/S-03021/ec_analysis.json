@@ -1,0 +1,52 @@
+{
+  "4": {
+    "ratio_ci95": [
+      1.9356880439673232,
+      2.1757178187208646
+    ],
+    "ratio_full_over_ph": 2.054262663759019,
+    "ratio_target_in_ci": true,
+    "slope_full": 0.5091727675029997,
+    "slope_full_ci95": [
+      0.49826752286136133,
+      0.5201093066681776
+    ],
+    "slope_ph": 0.5033454687096914,
+    "slope_ph_ci95": [
+      0.4920322964358675,
+      0.5169730783025069
+    ],
+    "slopes_in_0_42_0_58": true,
+    "target_ratio": 2.0
+  },
+  "8": {
+    "ratio_ci95": [
+      2.6078162422424995,
+      2.893270002174848
+    ],
+    "ratio_full_over_ph": 2.7955075417048345,
+    "ratio_target_in_ci": true,
+    "slope_full": 0.48849227452095617,
+    "slope_full_ci95": [
+      0.46516194996127613,
+      0.5011799313233405
+    ],
+    "slope_ph": 0.4988027668606512,
+    "slope_ph_ci95": [
+      0.48417302757381636,
+      0.5111946465319934
+    ],
+    "slopes_in_0_42_0_58": true,
+    "target_ratio": 2.8284271247461903
+  },
+  "all_ratio_targets_in_ci": true,
+  "all_slopes_in_band": true,
+  "bootstrap": {
+    "cluster": "curve",
+    "draws": 4000,
+    "seed": 240220261220
+  },
+  "pairs": 1600,
+  "schema": "t2402-ec-analysis-v1",
+  "trials_per_curve": 100
+}
