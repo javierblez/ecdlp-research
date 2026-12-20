@@ -1,0 +1,189 @@
+{
+  "adaptive_game_tree_case": "M3_5_7_11_N35",
+  "adaptive_game_tree_rows": 1600,
+  "adaptive_strict_gain_over_bsgs_rows": 1228,
+  "adaptive_strict_gain_rows": 263,
+  "all_results_exact_rational": true,
+  "allocation_rows": 57600,
+  "allocation_switches": 44750,
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "cases": [
+    {
+      "N": 35,
+      "name": "M3_5_7_11_N35",
+      "r": [
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "N": 50,
+      "name": "M3_5_7_11_N50",
+      "r": [
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "N": 77,
+      "name": "M3_5_7_11_N77",
+      "r": [
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "N": 77,
+      "name": "M3_7_11_13_N77",
+      "r": [
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 385,
+      "name": "M3_7_11_13_N385",
+      "r": [
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 1000,
+      "name": "M3_7_11_13_N1000",
+      "r": [
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 77,
+      "name": "M4_5_7_11_13_N77",
+      "r": [
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 385,
+      "name": "M4_5_7_11_13_N385",
+      "r": [
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 1000,
+      "name": "M4_5_7_11_13_N1000",
+      "r": [
+        5,
+        7,
+        11,
+        13
+      ]
+    }
+  ],
+  "equal_success_when_unweighted_feasible": true,
+  "generation_seconds": 18.197716540998954,
+  "independent_bruteforce_adaptive_checks": 320,
+  "independent_slow_allocation_checks": 372,
+  "max_adaptive_gain_example": {
+    "adaptive_success": "29/35",
+    "budget": 3,
+    "case": "M3_5_7_11_N35",
+    "nonadaptive_collision_success": "22/35",
+    "weights": [
+      2,
+      2,
+      1
+    ]
+  },
+  "max_adaptive_gain_over_collision_allocation": "1/5",
+  "max_unweighted_cost_regret": 18,
+  "max_unweighted_cost_regret_example": {
+    "budget": 23,
+    "case": "M3_7_11_13_N77",
+    "equal_success": "77/77",
+    "model": "collision",
+    "unweighted_cost_rescored": 23,
+    "unweighted_q": [
+      2,
+      0,
+      3
+    ],
+    "weighted_cost": 5,
+    "weighted_cost_saving": 18,
+    "weighted_q": [
+      2,
+      3,
+      0
+    ],
+    "weights": [
+      1,
+      1,
+      7
+    ]
+  },
+  "models": [
+    "bsgs",
+    "collision"
+  ],
+  "no_wall_clock_or_asymptotic_speedup_claim": true,
+  "packing": {
+    "adaptive_order": "weight vector, budget for M3_5_7_11_N35 only",
+    "adaptive_row": "uint16 exact adaptive success numerator; all comparison fields recomputed",
+    "allocation_order": "case, model, weight vector, budget",
+    "allocation_row": "uint8 cost, four uint8 q entries (255 padding), uint16 exact success numerator"
+  },
+  "positive_unweighted_cost_regret_rows": 2525,
+  "r60_anchors": [
+    "bsgs:B10:published_q(4, 5, 0)=35/35; cost_min_q(4, 5, 0):cost9",
+    "collision:B2:published_q(1, 1, 0)=27/35; cost_min_q(1, 1, 0):cost2",
+    "collision:B4:published_q(0, 2, 2)=35/35; cost_min_q(1, 2, 0):cost3"
+  ],
+  "schema": "t2389-summary-v1",
+  "unweighted_allocation_feasible_rows": 15737,
+  "unweighted_allocation_infeasible_rows": 41863,
+  "weight_values": [
+    1,
+    2,
+    3,
+    7
+  ]
+}
