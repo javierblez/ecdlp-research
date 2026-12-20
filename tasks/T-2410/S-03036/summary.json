@@ -1,0 +1,45 @@
+{
+  "all_permutations_and_adaptive_match": true,
+  "exact_cells": 116160,
+  "mass_only_positive_regret_cells": 52765,
+  "max_mass_only_regret": "60/17",
+  "max_regret_example": {
+    "adaptive_cost_num": 80,
+    "adaptive_order": [
+      1,
+      2,
+      0
+    ],
+    "counts": [
+      5,
+      5,
+      5
+    ],
+    "m": 3,
+    "mass_cost_den": 17,
+    "mass_cost_num": 140,
+    "mass_only_regret_den": 17,
+    "mass_only_regret_num": 60,
+    "r": 17,
+    "ratio_cost_den": 17,
+    "ratio_cost_num": 80,
+    "ratio_order": [
+      1,
+      2,
+      0
+    ],
+    "ratio_order_changed": true,
+    "residual": "1",
+    "weights": [
+      7,
+      1,
+      1
+    ]
+  },
+  "no_wall_clock_or_o_sqrt_claim": true,
+  "policy_cells": 0,
+  "ratio_order_changes": 52765,
+  "schema": "t2410-summary-v1",
+  "strict_adaptive_gain_cells": 0,
+  "unit_cost_specialization_checked": true
+}
