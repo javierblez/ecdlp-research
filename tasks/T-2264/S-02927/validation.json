@@ -1,0 +1,10 @@
+{
+ "task": "T-2264",
+ "engine": "g6_t2264.rs",
+ "validation_rows": 118,
+ "validation_checks": 708,
+ "validation_mismatches": 0,
+ "bad_rows": 0,
+ "checkpoint_source": "T-2037/S-02609 start0 checkpoints (t2037_s0_checkpoints.csv)",
+ "engine_sha256": "3465871e1c87ed1ea45b8965d8ece629e73c25cf9d6b60ed2c65f004752d8590"
+}
