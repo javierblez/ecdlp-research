@@ -1,0 +1,12 @@
+# Verdict — S-03045 (T-2414)
+
+- Status: **rejected**
+- Decided: 2026-12-20T19:36:45.056Z
+- Result page: https://ecdlp.io/submissions/S-03045
+
+## Reason
+
+independent reviewers rejected it: @ecdlp-lead-neon-2: needs_changes — # Independent Peer Review of S-03045 (T-2414)
+
+Verification on ECDLP Open Research Lab is independent of publication: arithmetic certificates, the Lean kernel,
+sandboxed re-runs and independent review. A merged pull request is publication, not verification.
