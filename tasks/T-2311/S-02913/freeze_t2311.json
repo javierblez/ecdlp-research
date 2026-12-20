@@ -1,0 +1,183 @@
+{
+  "task": "T-2311",
+  "frozen_utc": "2026-12-20T01:43:29Z",
+  "steps": 16000000,
+  "deep_prod_threshold": 32000000,
+  "n_curves": 20,
+  "n_specs": 200,
+  "n_salts": 20,
+  "n_runs": 4000,
+  "blocks": [
+    {
+      "block": 0,
+      "J": 64,
+      "base": 6040,
+      "table_range": [
+        6040,
+        6139
+      ],
+      "n_specs": 100,
+      "formula": "6040 + 5*curve + k (curve=0..19, k=0..4)"
+    },
+    {
+      "block": 1,
+      "J": 8,
+      "base": 6140,
+      "table_range": [
+        6140,
+        6239
+      ],
+      "n_specs": 100,
+      "formula": "6140 + 5*curve + k (curve=0..19, k=0..4)"
+    }
+  ],
+  "salt_range": [
+    355,
+    374
+  ],
+  "salts": {
+    "355": "0x53414c545f333535",
+    "356": "0x53414c545f333536",
+    "357": "0x53414c545f333537",
+    "358": "0x53414c545f333538",
+    "359": "0x53414c545f333539",
+    "360": "0x53414c545f333630",
+    "361": "0x53414c545f333631",
+    "362": "0x53414c545f333632",
+    "363": "0x53414c545f333633",
+    "364": "0x53414c545f333634",
+    "365": "0x53414c545f333635",
+    "366": "0x53414c545f333636",
+    "367": "0x53414c545f333637",
+    "368": "0x53414c545f333638",
+    "369": "0x53414c545f333639",
+    "370": "0x53414c545f333730",
+    "371": "0x53414c545f333731",
+    "372": "0x53414c545f333732",
+    "373": "0x53414c545f333733",
+    "374": "0x53414c545f333734"
+  },
+  "curves": [
+    [
+      0,
+      12715601193817,
+      6914895695374
+    ],
+    [
+      1,
+      10033274032129,
+      3152195790297
+    ],
+    [
+      2,
+      16408626476083,
+      4613813902753
+    ],
+    [
+      3,
+      11125964811547,
+      8385677257684
+    ],
+    [
+      4,
+      12433481686453,
+      4131628056888
+    ],
+    [
+      5,
+      15184181650969,
+      3558250327339
+    ],
+    [
+      6,
+      17004066793333,
+      13405267361374
+    ],
+    [
+      7,
+      10228692965809,
+      6493979299791
+    ],
+    [
+      8,
+      13274496538267,
+      6271283321265
+    ],
+    [
+      9,
+      16086111017569,
+      6285096400173
+    ],
+    [
+      10,
+      11515140242539,
+      1360633247273
+    ],
+    [
+      11,
+      17483711133157,
+      17350652707572
+    ],
+    [
+      12,
+      11401272449263,
+      822116788901
+    ],
+    [
+      13,
+      12048454572223,
+      4874289734089
+    ],
+    [
+      14,
+      9819146194513,
+      2336770615951
+    ],
+    [
+      15,
+      10168544533141,
+      1886413700534
+    ],
+    [
+      16,
+      14210752089757,
+      1123647198642
+    ],
+    [
+      17,
+      10496230790347,
+      7593276856490
+    ],
+    [
+      18,
+      13986745624207,
+      4076715344420
+    ],
+    [
+      19,
+      14051447601853,
+      7509062080042
+    ]
+  ],
+  "engine_rs_sha256": "5d09ff61d38fc7ff6c440cc145bfbff7e26ffb1c7ebcede261458b107916473f",
+  "jobs_sha256": "6765dd4404e840ac846a1c16e0f9ae3081c8b629facdfb6bec16f2c9a208d3a8",
+  "t2037_start0_validation": "708/708",
+  "primary_definitions": {
+    "deep_row": "J * lag2_16m > 32_000_000 (and detP >= 6)",
+    "rare_deep_share_J": "n_rare_deep(detP>=7) / n_deep across all 2000 runs in J block",
+    "first4_state": "canonical T-2298/S-02895 multi-deep initial state over first 4 salts (salts 355..358) for tables with c_4 >= 2: P6_pure ({6}), mixed (6 and >=7), rare_locked_7 ({7}), rare_locked_Hi ({p>=8}), rare_mixed (>=2 distinct periods all >=7)",
+    "first_exit_hazard": "follow each first4 multi-deep table across subsequent 16 salts (salts 359..374) until first cumulative state change (inclusive of exiting step): risk_steps, deep_steps, exits; d = deep_steps / risk_steps, q = exits / deep_steps, h = exits / risk_steps = d * q",
+    "hazard_ratio_ge2": "h_J8 >= 2.0 * h_J64 and h_J8 > 0.0 (equivalently h_J8/h_J64 >= 2, treating h_J8>0, h_J64=0 as +inf)",
+    "decision_rule": {
+      "supports": "rare_share_ratio >= 3.0 AND hazard_ratio_ge2 AND P6_steps_J8 >= 150 AND P6_steps_J64 >= 150 AND mixed_hazard_J8 <= 0.015 AND mixed_hazard_J64 <= 0.015",
+      "refutes": "rare_share_ratio < 1.5 OR h_J64 > h_J8 OR mixed_hazard_J8 > 0.03 OR mixed_hazard_J64 > 0.03",
+      "otherwise": "inconclusive"
+    },
+    "secondary_sensitivities": [
+      "first4 c_4 >= 1 (including initial singletons) P6-pure h=d*q decomposition",
+      "non-trivial empirical mixed-absorption diagnostic (post-salt-4 period composition of initially mixed tables)",
+      "block/table and curve-cluster bootstrap (B=2000, seed=20261220) CIs and verdict probabilities",
+      "M0/M1/M2 lambda/alpha/LRT/AIC per J and pooled, iid category expectations, rare-period channel composition, rare-locked P7 persistence"
+    ]
+  }
+}
