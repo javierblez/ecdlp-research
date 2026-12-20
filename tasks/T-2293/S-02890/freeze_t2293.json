@@ -1,0 +1,85 @@
+{
+  "definitions": {
+    "P0_active": "detP == 0 and l16 > 0",
+    "P0_log_rate": "ln(l16 / 16000000)",
+    "P4_dead": "detP == 4 and l4 == l8 == l16 and l4 > 0",
+    "active_P_ge_6": "detP >= 6 and l16 > l8",
+    "classes": "prod = J*l16; clean <= 3200000, mild <= 32000000, deep > 32000000",
+    "dead": "l4 == l8 == l16",
+    "delta": "S - (16000000 - P * l16 / m)",
+    "log_base": "natural logarithm (math.log)",
+    "m": "ceil(P * l16 / 16000000)",
+    "zA": "ln(delta) - (0.276 + 0.669*ln(S))",
+    "zD": "ln(l4) - (-2.187 + 0.979*ln(S) - 0.579*log2(J))"
+  },
+  "engine_validation": {
+    "t2037_checks": 708,
+    "t2037_mismatches": 0
+  },
+  "grid": {
+    "J": [
+      32,
+      64
+    ],
+    "curves": 20,
+    "primary_runs": 4800,
+    "salts": {
+      "salt315": "0x53414c545f333135",
+      "salt316": "0x53414c545f333136",
+      "salt317": "0x53414c545f333137",
+      "salt318": "0x53414c545f333138",
+      "salt319": "0x53414c545f333139",
+      "salt320": "0x53414c545f333230",
+      "salt321": "0x53414c545f333231",
+      "salt322": "0x53414c545f333232",
+      "salt323": "0x53414c545f333233",
+      "salt324": "0x53414c545f333234",
+      "salt325": "0x53414c545f333235",
+      "salt326": "0x53414c545f333236"
+    },
+    "salts_count": 12,
+    "specs_total": 400,
+    "steps": 16000000,
+    "table_blocks": {
+      "32": [
+        6400,
+        6599
+      ],
+      "64": [
+        6600,
+        6799
+      ]
+    },
+    "table_formula": "table = base + 10*curve + k (base=6400 for J=32, 6600 for J=64; curve=0..19, k=0..9)",
+    "tables_per_curve_per_J": 10
+  },
+  "model": "scalar-class G6 walk (mu6 canonical fold, mod-J mix64 index, lags 2..12 index+1 escape, SplitMix64 offsets, passive sustained-3P detector P=1..64); 16,000,000 additions; 44-bit certified curves",
+  "primary_endpoint": {
+    "bootstrap": {
+      "ci": 0.95,
+      "clusters": [
+        "table",
+        "curve"
+      ],
+      "reps": 2000,
+      "seed": 20261219
+    },
+    "metric": "Spearman(table mean P0_log_rate, table mean zD)",
+    "sample": "fresh tables (specs) with >=1 P0-active row and >=1 P4-dead row",
+    "verdict_rule": {
+      "inconclusive": "otherwise",
+      "refutes": "shared_tables >= 20 and (spearman <= 0.10 or (table_ci_hi <= 0.15 and curve_ci_hi <= 0.15))",
+      "supports": "shared_tables >= 20 and spearman >= 0.35 and table_ci_lo > 0 and curve_ci_lo > 0"
+    }
+  },
+  "secondary_endpoints": [
+    "within-J Spearman (J=32 and J=64 separately) with table/curve cluster bootstrap 95% CIs and J-adjusted Pearson",
+    "exploratory P0-active vs active P>=6 zA correlation (plus raw ln(S), m/P, ln(l16), P)",
+    "P0 log-rate ICC across salts",
+    "J64/J32 P0 median rate ratio",
+    "fresh P4-dead OLS fit ln(l4) ~ a + b*ln(S) + c*log2(J) and mechanistic b(table)=l4/S check",
+    "dead-active overlap zD vs zA across fresh tables",
+    "complete branch totals, classes, period histograms, and P4-dead fraction"
+  ],
+  "task": "T-2293"
+}
