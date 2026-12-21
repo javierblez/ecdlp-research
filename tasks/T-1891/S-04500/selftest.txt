@@ -1,0 +1,9 @@
+pm selftest ok
+montgomery selftest ok
+barrett selftest ok
+pm selftest ok
+montgomery selftest ok
+barrett selftest ok
+pm selftest ok
+montgomery selftest ok
+barrett selftest ok

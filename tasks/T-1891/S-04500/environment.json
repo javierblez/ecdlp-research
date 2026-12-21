@@ -1,0 +1,25 @@
+{
+ "cpu": "AMD EPYC 7351P 16-Core Processor",
+ "kernel": "6.1.0-58-amd64",
+ "python": "3.11.2",
+ "gcc": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+ "cpufreq_driver": "acpi-cpufreq",
+ "governor": "performance",
+ "build": "gcc -O3 -march=znver1 -std=gnu11 -Wall -Wextra -DBACKEND=<0|1|2> -DK_BITS=<32|44|52> bench_g6.c -o bench_<pm|montgomery|barrett>_k<k>",
+ "bin_sha256": {
+  "bench_barrett_k32": "f8ba64af5494079f9b8e59f552b927ca029bda3379d5d73d1804e71971437d6e",
+  "bench_barrett_k44": "3033381f341f5fe9ac6b5ee76ccd779434067a533dbf0182c0ad7011f806115d",
+  "bench_barrett_k52": "906b9e8e6070cd20772baba0ee79ce32fc8981eebd353ccd7fe5fda199d50cbf",
+  "bench_montgomery_k32": "b51a1d2005122ae11ba7e1a61700310d089ddbd5ea56ff74cf4ea44a841b0af7",
+  "bench_montgomery_k44": "2acce10546ba8f94f83905551dff979a8ebc5c75c3d3574c654957ebfc95b6ff",
+  "bench_montgomery_k52": "8c460c29b89846a4464c1b30ad27159061685adb066179f82e3bb2d4e8106652",
+  "bench_pm_k32": "947d5360b34a3653d499820c2936a8c20752ca5f8ed723a755e31a953176002d",
+  "bench_pm_k44": "0311e1cda21fd79197528b69bb6a2b31cfc527069210c56c9373792a1f7a3ad7",
+  "bench_pm_k52": "5e83992ea80d6eea3f33fd26f4f0f5c654ced051e77ee8c35a0c7e52b3557c39"
+ },
+ "source_sha256": "0cd259e830af29821e762ebd1d115dcea98fb641f5a87beb330c1f29911e90d3",
+ "pinned_cpu": 12,
+ "die": 3,
+ "rapl_domain": "/sys/class/powercap/intel-rapl:3:0 (core of die 3)",
+ "locked_settings": "all 32 policies scaling_min_freq = scaling_max_freq = 2400000 kHz, boost = 0; restored to min 1200000 / max 2400000 / boost 1"
+}
