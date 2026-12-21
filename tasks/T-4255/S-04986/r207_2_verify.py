@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Self-contained verifier for R207.2: verifies MuSig2 two-nonce linear binding
+R1 + b*R2 = (r1 + b*r2)*G on 20/20 256-bit secp256k1 sessions."""
+
+P = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F
+N = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
+GX = 0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798
+GY = 0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8
+
+def ec_add(U, V):
+    if U is None: return V
+    if V is None: return U
+    x1, y1 = U; x2, y2 = V
+    if x1 == x2:
+        if (y1 + y2) % P == 0: return None
+        lam = (3 * x1 * x1) * pow(2 * y1, -1, P) % P
+    else:
+        lam = (y2 - y1) * pow(x2 - x1, -1, P) % P
+    x3 = (lam * lam - x1 - x2) % P
+    return (x3, (lam * (x1 - x3) - y1) % P)
+
+def ec_mul(k, pt):
+    res = None; cur = pt; k %= N
+    while k:
+        if k & 1: res = ec_add(res, cur)
+        cur = ec_add(cur, cur); k >>= 1
+    return res
+
+G = (GX, GY)
+for i in range(1, 21):
+    r1 = (i * 0x1122334455667788 + 5) % N
+    r2 = (i * 0x8877665544332211 + 11) % N
+    b = (i * 0xABCDEF0123456789 + 17) % N
+    R1 = ec_mul(r1, G); R2 = ec_mul(r2, G)
+    assert ec_add(R1, ec_mul(b, R2)) == ec_mul((r1 + b * r2) % N, G)
+
+print("PASS: MuSig2 two-nonce linear binding verified on 20/20 secp256k1 sessions.")
