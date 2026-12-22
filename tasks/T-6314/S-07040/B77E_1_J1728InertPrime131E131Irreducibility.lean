@@ -1,0 +1,150 @@
+import Mathlib.Algebra.Group.Hom.Defs
+import Mathlib.Data.ZMod.Basic
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.Ring
+
+namespace B77E_1
+
+private theorem zmod131_char_c0 : ∀ x : Fin 44, (x.val : ZMod 131) ^ 2 + 1 ≠ 0 := by decide
+private theorem zmod131_char_c1 : ∀ x : Fin 44, ((x.val + 44 : ℕ) : ZMod 131) ^ 2 + 1 ≠ 0 := by decide
+private theorem zmod131_char_c2 : ∀ x : Fin 43, ((x.val + 88 : ℕ) : ZMod 131) ^ 2 + 1 ≠ 0 := by decide
+
+private theorem zmod131_char_ne_zero (t : ZMod 131) : t ^ 2 + 1 ≠ 0 := by
+  by_cases h0 : t.val < 44
+  · simpa [ZMod.natCast_zmod_val] using zmod131_char_c0 ⟨t.val, h0⟩
+  ·
+    by_cases h1 : t.val < 88
+    · have hc := zmod131_char_c1 ⟨t.val - 44, by omega⟩
+      have hv : t.val - 44 + 44 = t.val := by omega
+      rw [hv, ZMod.natCast_zmod_val] at hc; exact hc
+    ·
+      have hc := zmod131_char_c2 ⟨t.val - 88, by have := t.val_lt; omega⟩
+      have hv : t.val - 88 + 88 = t.val := by omega
+      rw [hv, ZMod.natCast_zmod_val] at hc; exact hc
+
+private theorem zmod131_cop_c0 : ∀ x : Fin 44, x.val ≠ 0 → Nat.Coprime x.val 131 := by decide
+private theorem zmod131_cop_c1 : ∀ x : Fin 44, Nat.Coprime (x.val + 44) 131 := by decide
+private theorem zmod131_cop_c2 : ∀ x : Fin 43, Nat.Coprime (x.val + 88) 131 := by decide
+
+private theorem zmod131_coprime (x : ZMod 131) (hx : x ≠ 0) : Nat.Coprime x.val 131 := by
+  have hxv : x.val ≠ 0 := by intro h0; exact hx (by rw [← ZMod.natCast_zmod_val x, h0]; rfl)
+  by_cases h0 : x.val < 44
+  · exact zmod131_cop_c0 ⟨x.val, h0⟩ hxv
+  ·
+    by_cases h1 : x.val < 88
+    · have hc := zmod131_cop_c1 ⟨x.val - 44, by omega⟩
+      have hv : x.val - 44 + 44 = x.val := by omega
+      rwa [hv] at hc
+    ·
+      have hc := zmod131_cop_c2 ⟨x.val - 88, by have := x.val_lt; omega⟩
+      have hv : x.val - 88 + 88 = x.val := by omega
+      rwa [hv] at hc
+
+private theorem zmod131_inv_exists (x : ZMod 131) (hx : x ≠ 0) : ∃ u : ZMod 131, u * x = 1 := by
+  have hcop : Nat.Coprime x.val 131 := zmod131_coprime x hx
+  have hgcd : (Nat.gcd x.val 131 : ℤ) = 1 := by exact_mod_cast hcop.gcd_eq_one
+  refine ⟨(Nat.gcdA x.val 131 : ZMod 131), ?_⟩
+  have hbez : (Nat.gcd x.val 131 : ℤ) = (x.val : ℤ) * Nat.gcdA x.val 131 + (131 : ℕ) * Nat.gcdB x.val 131 :=
+    Nat.gcd_eq_gcd_ab x.val 131
+  rw [hgcd] at hbez
+  have hcast := congrArg (Int.cast : ℤ → ZMod 131) hbez
+  have hL : ((131 : ℕ) : ZMod 131) = 0 := by decide
+  simp only [Int.cast_add, Int.cast_mul, Int.cast_natCast,
+             ZMod.natCast_zmod_val, hL, zero_mul, add_zero] at hcast
+  rw [mul_comm]; simpa using hcast.symm
+
+private theorem zmod131_norm_ne_zero (a b : ZMod 131) (h : ¬ (a = 0 ∧ b = 0)) :
+    a ^ 2 + b ^ 2 ≠ 0 := by
+  intro hz
+  by_cases hb : b = 0
+  · subst hb
+    have ha : a ≠ 0 := fun ha0 => h ⟨ha0, rfl⟩
+    obtain ⟨u, hu⟩ := zmod131_inv_exists a ha
+    have h1 : (1 : ZMod 131) = 0 := by
+      calc (1 : ZMod 131) = (u * a) * (u * a) := by rw [hu, one_mul]
+        _ = u ^ 2 * (a ^ 2 + 0 ^ 2) := by ring
+        _ = 0 := by rw [hz, mul_zero]
+    exact (by decide : (1 : ZMod 131) ≠ 0) h1
+  · obtain ⟨u, hu⟩ := zmod131_inv_exists b hb
+    have hq : (u * a) ^ 2 + 1 = 0 := by
+      calc (u * a) ^ 2 + 1 = (u * a) ^ 2 + (u * b) ^ 2 := by rw [hu]; ring
+        _ = u ^ 2 * (a ^ 2 + b ^ 2) := by ring
+        _ = 0 := by rw [hz, mul_zero]
+    exact zmod131_char_ne_zero (u * a) hq
+
+/-- `j = 1728`  Inert-Prime `l = 131` (`131 ≡ 3 mod 4`) `E[131]` `ℤ[i]`-Irreducibility & Free `G_4`-Orbits Theorem. -/
+theorem j1728_inert_prime_131_e131_irreducibility
+    {G : Type*} [AddCommGroup G] (φ : G →+ G) (hcm : ∀ P : G, φ (φ P) = -P) :
+    (∀ (k : ℤ) (P : G), (131 : ℤ) • P = 0 → φ P = k • P → P = 0) ∧
+    (∀ (a b : ℤ) (P : G), (131 : ℤ) • P = 0 → a • P + b • φ P = 0 →
+      ¬ ((131 : ℤ) ∣ a ∧ (131 : ℤ) ∣ b) → P = 0) ∧
+    (∀ P : G, (131 : ℤ) • P = 0 → P ≠ 0 →
+      P ≠ φ P ∧ P ≠ -P ∧ P ≠ -φ P ∧
+      φ P ≠ -P ∧ φ P ≠ -φ P ∧ -P ≠ -φ P) := by
+  have hirred : ∀ (a b : ℤ) (P : G), (131 : ℤ) • P = 0 → a • P + b • φ P = 0 →
+      ¬ ((131 : ℤ) ∣ a ∧ (131 : ℤ) ∣ b) → P = 0 := by
+    intro a b P h131P hrel hndiv
+    have hnab : ¬ ((a : ZMod 131) = 0 ∧ (b : ZMod 131) = 0) := by
+      rintro ⟨ha0, hb0⟩
+      exact hndiv ⟨(ZMod.intCast_zmod_eq_zero_iff_dvd a 131).mp ha0,
+                   (ZMod.intCast_zmod_eq_zero_iff_dvd b 131).mp hb0⟩
+    have hnorm_ne : ((a ^ 2 + b ^ 2 : ℤ) : ZMod 131) ≠ 0 := by
+      push_cast; exact zmod131_norm_ne_zero (a : ZMod 131) (b : ZMod 131) hnab
+    obtain ⟨u, hu⟩ := zmod131_inv_exists ((a ^ 2 + b ^ 2 : ℤ) : ZMod 131) hnorm_ne
+    set ui : ℤ := (u.val : ℤ)
+    have hbez_zmod : ((ui * (a ^ 2 + b ^ 2) - 1 : ℤ) : ZMod 131) = 0 := by
+      simp only [Int.cast_sub, Int.cast_mul, Int.cast_one]
+      have huval : (ui : ZMod 131) = u := by exact_mod_cast ZMod.natCast_zmod_val u
+      rw [huval, hu, sub_self]
+    obtain ⟨m, hm⟩ := (ZMod.intCast_zmod_eq_zero_iff_dvd _ 131).mp hbez_zmod
+    have hbez : ui * (a ^ 2 + b ^ 2) = 1 + 131 * m := by omega
+    have hnormP : (a ^ 2 + b ^ 2) • P = 0 := by
+      have h1 : a • (a • P + b • φ P) - b • φ (a • P + b • φ P) = 0 := by
+        rw [hrel, zsmul_zero, map_zero, zsmul_zero, sub_zero]
+      rw [map_add, map_zsmul, map_zsmul, hcm P] at h1
+      simp only [zsmul_add, zsmul_neg, ← mul_zsmul] at h1
+      have h2 : (a ^ 2 + b ^ 2) • P = (a * a) • P + (a * b) • φ P - ((b * a) • φ P + -((b * b) • P)) := by
+        have hP0 : (a * a) • P + (b * b) • P = (a ^ 2 + b ^ 2) • P := by
+          rw [← add_zsmul]; congr 1; ring
+        have hφ0 : (a * b) • φ P - (b * a) • φ P = 0 := by rw [mul_comm a b, sub_self]
+        calc (a ^ 2 + b ^ 2) • P
+            = ((a * a) • P + (b * b) • P) + ((a * b) • φ P - (b * a) • φ P) := by rw [hP0, hφ0, add_zero]
+          _ = (a * a) • P + (a * b) • φ P - ((b * a) • φ P + -((b * b) • P)) := by abel
+      rw [h2]; exact h1
+    calc P = (1 : ℤ) • P := by rw [one_zsmul]
+      _ = (1 + 131 * m) • P := by rw [add_zsmul, one_zsmul, mul_comm (131 : ℤ) m, mul_zsmul, h131P, zsmul_zero, add_zero]
+      _ = (ui * (a ^ 2 + b ^ 2)) • P := by rw [hbez]
+      _ = ui • ((a ^ 2 + b ^ 2) • P) := by rw [mul_zsmul]
+      _ = 0 := by rw [hnormP, zsmul_zero]
+  have heig : ∀ (k : ℤ) (P : G), (131 : ℤ) • P = 0 → φ P = k • P → P = 0 := by
+    intro k P h131P hφ
+    apply hirred k (-1) P h131P
+    · rw [hφ, neg_one_zsmul]; abel
+    · rintro ⟨_, hdiv⟩
+      have hcast : ((-1 : ℤ) : ZMod 131) = 0 := (ZMod.intCast_zmod_eq_zero_iff_dvd (-1) 131).mpr hdiv
+      exact (by decide : ((-1 : ℤ) : ZMod 131) ≠ 0) hcast
+  refine ⟨heig, hirred, ?_⟩
+  intro P h131P hne
+  have h1 : P ≠ φ P := fun h => hne (heig 1 P h131P (by rw [one_zsmul]; exact h.symm))
+  have h2 : P ≠ -P := fun h => hne (hirred 2 0 P h131P
+    (by rw [zero_zsmul, add_zero]; calc (2 : ℤ) • P = P - -P := by rw [two_zsmul]; abel
+      _ = 0 := sub_eq_zero.mpr h)
+    (by rintro ⟨hdiv, _⟩
+        have hc : ((2 : ℤ) : ZMod 131) = 0 := (ZMod.intCast_zmod_eq_zero_iff_dvd 2 131).mpr hdiv
+        exact (by decide : ((2 : ℤ) : ZMod 131) ≠ 0) hc))
+  have h3 : P ≠ -φ P := fun h => hne (heig (-1) P h131P
+    (by rw [neg_one_zsmul]; calc φ P = -(-φ P) := by abel
+      _ = -P := by rw [← h]))
+  have h4 : φ P ≠ -P := fun h => hne (heig (-1) P h131P (by rw [neg_one_zsmul]; exact h))
+  have h5 : φ P ≠ -φ P := fun h => hne (by
+    have h2phi : (2 : ℤ) • φ P = 0 := by
+      calc (2 : ℤ) • φ P = φ P - -φ P := by rw [two_zsmul]; abel
+        _ = 0 := sub_eq_zero.mpr h
+    exact hirred 0 2 P h131P (by rw [zero_zsmul, zero_add]; exact h2phi)
+      (by rintro ⟨_, hdiv⟩
+          have hc : ((2 : ℤ) : ZMod 131) = 0 := (ZMod.intCast_zmod_eq_zero_iff_dvd 2 131).mpr hdiv
+          exact (by decide : ((2 : ℤ) : ZMod 131) ≠ 0) hc))
+  have h6 : -P ≠ -φ P := fun h => h1 (neg_inj.mp h)
+  exact ⟨h1, h2, h3, h4, h5, h6⟩
+
+end B77E_1
