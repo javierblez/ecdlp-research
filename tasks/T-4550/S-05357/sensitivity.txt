@@ -1,0 +1,6 @@
+window 2^13,  4 points/octave ( 75 sieves): u=2.0 C=4330.4 z=+0.684 | u=2.5 C=2559.5 z=+0.705 | u=3.0 C=1358.7 z=-0.259
+window 2^14,  4 points/octave ( 75 sieves): u=2.0 C=4329.8 z=+0.696 | u=2.5 C=2561.0 z=+0.666 | u=3.0 C=1360.2 z=-0.307
+window 2^14,  8 points/octave (147 sieves): u=2.0 C=4332.9 z=+0.622 | u=2.5 C=2562.9 z=+0.616 | u=3.0 C=1359.4 z=-0.281
+window 2^14, 16 points/octave (279 sieves): u=2.0 C=4331.9 z=+0.646 | u=2.5 C=2562.6 z=+0.623 | u=3.0 C=1360.0 z=-0.299
+window 2^15,  8 points/octave (147 sieves): u=2.0 C=4328.7 z=+0.724 | u=2.5 C=2561.9 z=+0.642 | u=3.0 C=1358.3 z=-0.244
+window 2^16, 16 points/octave (279 sieves): u=2.0 C=4330.9 z=+0.671 | u=2.5 C=2564.0 z=+0.587 | u=3.0 C=1359.3 z=-0.276
