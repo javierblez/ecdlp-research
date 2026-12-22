@@ -1,0 +1,43 @@
+import Mathlib.Tactic.NormNum
+
+namespace B34B_2
+
+def pDum : ℤ := 2 ^ 254 + 4707489545178046908921067385359695873
+def l2Dum : ℤ := 7237005577332262213973186563042994240830550913988829764193329267340910526465
+def dxDum : ℤ := 12664759760331458874453076485325239921453464099480452087338326217846593421315
+def dyDum : ℤ := 19449452489080454700052938888178047022232105581344979991269572405978697039868
+def l3Dum : ℤ := 16124556286336794757449029710639653834832981860992655790395663455303432225629
+def txDum : ℤ := 26586918612200025172663574889652563637597247063518212393170691946747032331143
+def tyDum : ℤ := 3576904064972091952554328254785285344757641953309388400080693193037794205553
+
+def pDee : ℤ := 2 ^ 254 + 4707489544292117082687961190295928833
+def l2Dee : ℤ := 7237005577332262213973186563042994240830550913988608281736770990792144584705
+def dxDee : ℤ := 12664759760331458874453076485325239921453464099480064493039349233886253023235
+def dyDee : ℤ := 19449452489080454700052938888178047022232105581344384757167572037753888571388
+def l3Dee : ℤ := 8506655678618624005898307012699659897116612477846258857480064147071468196054
+def txDee : ℤ := 19904549658061278899373467259880639130828501990582395692705381832477255773753
+def tyDee : ℤ := 19248348842401057686384651544564088509087795749268216915608386489902851277546
+
+/-- Concrete Zcash Halo 1 `Tweedledum` & `Tweedledee` (`y^2 = x^3 + 5`) Generator `(-1, 2)`
+    Doubling `[2]G` & Tripling `[3]G` Certificates. -/
+theorem tweedledum_and_tweedledee_double_triple_certs :
+    ((4 * l2Dum) % pDum = 3 ∧
+     dxDum = (l2Dum ^ 2 + 2) % pDum ∧
+     dyDum = (l2Dum * (-1 - dxDum) - 2) % pDum ∧
+     dyDum ^ 2 % pDum = (dxDum ^ 3 + 5) % pDum ∧
+     ((dxDum + 1) * l3Dum) % pDum = (dyDum - 2) % pDum ∧
+     txDum = (l3Dum ^ 2 + 1 - dxDum) % pDum ∧
+     tyDum = (l3Dum * (-1 - txDum) - 2) % pDum ∧
+     tyDum ^ 2 % pDum = (txDum ^ 3 + 5) % pDum) ∧
+    ((4 * l2Dee) % pDee = 3 ∧
+     dxDee = (l2Dee ^ 2 + 2) % pDee ∧
+     dyDee = (l2Dee * (-1 - dxDee) - 2) % pDee ∧
+     dyDee ^ 2 % pDee = (dxDee ^ 3 + 5) % pDee ∧
+     ((dxDee + 1) * l3Dee) % pDee = (dyDee - 2) % pDee ∧
+     txDee = (l3Dee ^ 2 + 1 - dxDee) % pDee ∧
+     tyDee = (l3Dee * (-1 - txDee) - 2) % pDee ∧
+     tyDee ^ 2 % pDee = (txDee ^ 3 + 5) % pDee) := by
+  unfold pDum l2Dum dxDum dyDum l3Dum txDum tyDum pDee l2Dee dxDee dyDee l3Dee txDee tyDee
+  norm_num
+
+end B34B_2
