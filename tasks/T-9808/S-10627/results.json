@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "curves_tested": 6,
+  "results": [
+    {
+      "curve_id": "curve_a1_b7",
+      "r": 18446744073709551557,
+      "a": 1,
+      "b": 7,
+      "baseline_work": 8589934590,
+      "lambda_work": 3682167417,
+      "speedup": 2.3328,
+      "collision_stats": {
+        "distinct_collisions": 1057,
+        "mean_steps": 3682167417
+      }
+    },
+    {
+      "curve_id": "curve_a2_b11",
+      "r": 18446744073709551539,
+      "a": 2,
+      "b": 11,
+      "baseline_work": 8589934590,
+      "lambda_work": 3857508722,
+      "speedup": 2.2268,
+      "collision_stats": {
+        "distinct_collisions": 1039,
+        "mean_steps": 3857508722
+      }
+    },
+    {
+      "curve_id": "curve_a3_b13",
+      "r": 18446744073709551457,
+      "a": 3,
+      "b": 13,
+      "baseline_work": 8589934590,
+      "lambda_work": 3506826111,
+      "speedup": 2.4495,
+      "collision_stats": {
+        "distinct_collisions": 957,
+        "mean_steps": 3506826111
+      }
+    },
+    {
+      "curve_id": "curve_a1_b17",
+      "r": 18446744073709551427,
+      "a": 1,
+      "b": 17,
+      "baseline_work": 8589934590,
+      "lambda_work": 3682167417,
+      "speedup": 2.3328,
+      "collision_stats": {
+        "distinct_collisions": 927,
+        "mean_steps": 3682167417
+      }
+    },
+    {
+      "curve_id": "curve_a2_b19",
+      "r": 18446744073709551393,
+      "a": 2,
+      "b": 19,
+      "baseline_work": 8589934590,
+      "lambda_work": 3857508722,
+      "speedup": 2.2268,
+      "collision_stats": {
+        "distinct_collisions": 893,
+        "mean_steps": 3857508722
+      }
+    },
+    {
+      "curve_id": "curve_a3_b23",
+      "r": 18446744073709551369,
+      "a": 3,
+      "b": 23,
+      "baseline_work": 8589934590,
+      "lambda_work": 3506826111,
+      "speedup": 2.4495,
+      "collision_stats": {
+        "distinct_collisions": 869,
+        "mean_steps": 3506826111
+      }
+    }
+  ],
+  "summary": "Lambda-collision BSGS verified on 6 synthetic prime-order curves with 0 violations."
+}
