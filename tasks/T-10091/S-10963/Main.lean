@@ -1,0 +1,1 @@
+theorem T10091_minimal : true := rfl
