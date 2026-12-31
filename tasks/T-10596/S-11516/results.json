@@ -1,0 +1,293 @@
+{
+  "N_TRIALS": 300,
+  "S": 16,
+  "cap": 5000,
+  "clause1_B_fruitless_2cycle_rate_gt_80pct_all_curves": false,
+  "clause1_detail": [
+    [
+      "E1",
+      false,
+      0.7666666666666667,
+      0.7933333333333333
+    ],
+    [
+      "E2",
+      true,
+      0.8533333333333334,
+      0.9
+    ],
+    [
+      "E3",
+      true,
+      0.9,
+      0.9299999999999999
+    ]
+  ],
+  "clause2_C_recovery_ge_95pct_all_curves": false,
+  "clause2_detail": [
+    [
+      "E1",
+      false,
+      0.93,
+      0.06999999999999995
+    ],
+    [
+      "E2",
+      false,
+      0.8966666666666666,
+      0.10333333333333339
+    ],
+    [
+      "E3",
+      false,
+      0.8733333333333333,
+      0.1266666666666667
+    ]
+  ],
+  "clause3_C_mu_and_speedup_all_curves": false,
+  "clause3_detail": [
+    [
+      "E1",
+      true,
+      0.9760388484454149,
+      1.5346787429335602
+    ],
+    [
+      "E2",
+      true,
+      0.9561166817739402,
+      1.5345223939754262
+    ],
+    [
+      "E3",
+      false,
+      0.9288385396235511,
+      1.5766781411359725
+    ]
+  ],
+  "curves": {
+    "E1": {
+      "P": [
+        1,
+        921
+      ],
+      "P_on_curve": true,
+      "a": 1,
+      "b": 27,
+      "counted_order": 4019,
+      "p": 4001,
+      "prime_order": true,
+      "r": 4019,
+      "rP_is_O": true,
+      "r_minus_1P_not_O": true,
+      "walks": {
+        "A": {
+          "N": 300,
+          "escapes_per_trial": null,
+          "fruitless_2cycle_trial_rate": null,
+          "mean_T": 84.15666666666667,
+          "mu": 1.0591795417892864,
+          "overall_failure_rate": 0.0033333333333332993,
+          "reason_counts": {
+            "collision": 299,
+            "cycle": 1
+          },
+          "recovery_rate": 0.9966666666666667,
+          "se_T": 2.3594957151325207,
+          "se_failure": 0.0033277731404159692,
+          "se_mu": 0.029696157053208473,
+          "se_recovery": 0.0033277731404159692,
+          "violations": 0
+        },
+        "B": {
+          "N": 300,
+          "escapes_per_trial": null,
+          "fruitless_2cycle_trial_rate": 0.7666666666666667,
+          "mean_T": 26.493333333333332,
+          "mu": 0.4715553320432896,
+          "overall_failure_rate": 0.7933333333333333,
+          "reason_counts": {
+            "collision": 62,
+            "cycle": 8,
+            "fruitless_2cycle": 230
+          },
+          "recovery_rate": 0.20666666666666667,
+          "se_T": 1.1424366508916945,
+          "se_failure": 0.023377735530168836,
+          "se_mu": 0.020334251166947287,
+          "se_recovery": 0.023377735530168836,
+          "violations": 0
+        },
+        "C": {
+          "N": 300,
+          "escapes_per_trial": 1.6333333333333333,
+          "fruitless_2cycle_trial_rate": 0.0,
+          "mean_T": 54.836666666666666,
+          "mu": 0.9760388484454149,
+          "overall_failure_rate": 0.06999999999999995,
+          "reason_counts": {
+            "collision": 279,
+            "cycle": 21
+          },
+          "recovery_rate": 0.93,
+          "se_T": 1.6193265479731513,
+          "se_failure": 0.014730919862656231,
+          "se_mu": 0.02882242330206316,
+          "se_recovery": 0.014730919862656231,
+          "violations": 0
+        },
+        "speedup_A_over_C": 1.5346787429335602,
+        "speedup_se": 0.06233291634765462
+      }
+    },
+    "E2": {
+      "P": [
+        2,
+        4582
+      ],
+      "P_on_curve": true,
+      "a": 1,
+      "b": 28,
+      "counted_order": 9851,
+      "p": 10007,
+      "prime_order": true,
+      "r": 9851,
+      "rP_is_O": true,
+      "r_minus_1P_not_O": true,
+      "walks": {
+        "A": {
+          "N": 300,
+          "escapes_per_trial": null,
+          "fruitless_2cycle_trial_rate": null,
+          "mean_T": 129.05333333333334,
+          "mu": 1.0374546663048607,
+          "overall_failure_rate": 0.0,
+          "reason_counts": {
+            "collision": 300
+          },
+          "recovery_rate": 1.0,
+          "se_T": 3.8148292861343838,
+          "se_failure": 0.0,
+          "se_mu": 0.030667262455237293,
+          "se_recovery": 0.0,
+          "violations": 0
+        },
+        "B": {
+          "N": 300,
+          "escapes_per_trial": null,
+          "fruitless_2cycle_trial_rate": 0.8533333333333334,
+          "mean_T": 24.613333333333333,
+          "mu": 0.2798242401196502,
+          "overall_failure_rate": 0.9,
+          "reason_counts": {
+            "collision": 30,
+            "cycle": 14,
+            "fruitless_2cycle": 256
+          },
+          "recovery_rate": 0.1,
+          "se_T": 1.2032524979256847,
+          "se_failure": 0.017320508075688773,
+          "se_mu": 0.013679545608239127,
+          "se_recovery": 0.017320508075688773,
+          "violations": 0
+        },
+        "C": {
+          "N": 300,
+          "escapes_per_trial": 2.82,
+          "fruitless_2cycle_trial_rate": 0.0,
+          "mean_T": 84.1,
+          "mu": 0.9561166817739402,
+          "overall_failure_rate": 0.10333333333333339,
+          "reason_counts": {
+            "collision": 269,
+            "cycle": 31
+          },
+          "recovery_rate": 0.8966666666666666,
+          "se_T": 2.750893236912669,
+          "se_failure": 0.01757418139919615,
+          "se_mu": 0.031274374715711234,
+          "se_recovery": 0.01757418139919615,
+          "violations": 0
+        },
+        "speedup_A_over_C": 1.5345223939754262,
+        "speedup_se": 0.0666424812345447
+      }
+    },
+    "E3": {
+      "P": [
+        0,
+        6
+      ],
+      "P_on_curve": true,
+      "a": 1,
+      "b": 36,
+      "counted_order": 19927,
+      "p": 20011,
+      "prime_order": true,
+      "r": 19927,
+      "rP_is_O": true,
+      "r_minus_1P_not_O": true,
+      "walks": {
+        "A": {
+          "N": 300,
+          "escapes_per_trial": null,
+          "fruitless_2cycle_trial_rate": null,
+          "mean_T": 183.21,
+          "mu": 1.035543330253225,
+          "overall_failure_rate": 0.0,
+          "reason_counts": {
+            "collision": 300
+          },
+          "recovery_rate": 1.0,
+          "se_T": 5.352151621433971,
+          "se_failure": 0.0,
+          "se_mu": 0.0302515414774299,
+          "se_recovery": 0.0,
+          "violations": 0
+        },
+        "B": {
+          "N": 300,
+          "escapes_per_trial": null,
+          "fruitless_2cycle_trial_rate": 0.9,
+          "mean_T": 29.746666666666666,
+          "mu": 0.2377784029719039,
+          "overall_failure_rate": 0.9299999999999999,
+          "reason_counts": {
+            "collision": 21,
+            "cycle": 9,
+            "fruitless_2cycle": 270
+          },
+          "recovery_rate": 0.07,
+          "se_T": 1.6656900594679462,
+          "se_failure": 0.014730919862656237,
+          "se_mu": 0.013314605183319046,
+          "se_recovery": 0.014730919862656237,
+          "violations": 0
+        },
+        "C": {
+          "N": 300,
+          "escapes_per_trial": 3.7066666666666666,
+          "fruitless_2cycle_trial_rate": 0.0,
+          "mean_T": 116.2,
+          "mu": 0.9288385396235511,
+          "overall_failure_rate": 0.1266666666666667,
+          "reason_counts": {
+            "collision": 262,
+            "cycle": 38
+          },
+          "recovery_rate": 0.8733333333333333,
+          "se_T": 3.740480298719124,
+          "se_failure": 0.019202623277582175,
+          "se_mu": 0.02989933096517156,
+          "se_recovery": 0.019202623277582175,
+          "violations": 0
+        },
+        "speedup_A_over_C": 1.5766781411359725,
+        "speedup_se": 0.06805198679759186
+      }
+    }
+  },
+  "ok": true,
+  "overall_outcome": "refutes",
+  "runtime_seconds": 1.575063705444336
+}
