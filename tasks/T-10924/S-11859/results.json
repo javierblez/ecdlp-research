@@ -1,0 +1,321 @@
+{
+  "ok": false,
+  "verdict": "REFUTES",
+  "parameters": {
+    "m": 16,
+    "N": 200,
+    "curves": [
+      10007,
+      12007,
+      15013,
+      18013
+    ],
+    "target_rho": 0.7071067811865475,
+    "target_eta": 0.03125
+  },
+  "certificates": [
+    {
+      "p": 10007,
+      "b": 28,
+      "r": 9851,
+      "P": [
+        2,
+        4582
+      ],
+      "r_prime": true,
+      "P_on_curve": true,
+      "rP_is_O": true,
+      "point_count_exact": true
+    },
+    {
+      "p": 12007,
+      "b": 22,
+      "r": 12007,
+      "P": [
+        2,
+        1640
+      ],
+      "r_prime": true,
+      "P_on_curve": true,
+      "rP_is_O": true,
+      "point_count_exact": true
+    },
+    {
+      "p": 15013,
+      "b": 35,
+      "r": 15073,
+      "P": [
+        1,
+        1123
+      ],
+      "r_prime": true,
+      "P_on_curve": true,
+      "rP_is_O": true,
+      "point_count_exact": true
+    },
+    {
+      "p": 18013,
+      "b": 19,
+      "r": 18181,
+      "P": [
+        1,
+        3025
+      ],
+      "r_prime": true,
+      "P_on_curve": true,
+      "rP_is_O": true,
+      "point_count_exact": true
+    }
+  ],
+  "per_curve": [
+    {
+      "p": 10007,
+      "b": 28,
+      "r": 9851,
+      "P": [
+        2,
+        4582
+      ],
+      "N": 200,
+      "mean_T_std": 182.775,
+      "mean_T_neg": 33.365,
+      "mean_T_ctrl": 31.05,
+      "rho_hat_Tneg_over_Tstd": 0.18254684721652306,
+      "abs_rho_minus_inv_sqrt2": 0.5245599339700244,
+      "T_neg_over_sqrt_pi_r_over_4": 0.3793202507418254,
+      "T_std_over_sqrt_pi_r_over_2": 1.4693210298109636,
+      "escape_sum": 191,
+      "T_neg_sum": 6673,
+      "eta_hat": 0.02862280833208452,
+      "abs_eta_minus_1_over_32": 0.002627191667915481,
+      "welch_t_neg_vs_ctrl": 0.9063518312891747,
+      "invariant_violations": 0,
+      "nondegenerate_first_collisions": 242,
+      "degenerate_first_collisions": 358,
+      "recovery_after_degenerate": 358,
+      "successful_recoveries": 600,
+      "incorrect_recoveries": 0,
+      "branch_increments_Rj_eq_O": 0,
+      "per_mode": {
+        "std": {
+          "T_sum": 36555,
+          "deg": 0,
+          "nondeg": 200,
+          "succ": 200,
+          "inv": 0
+        },
+        "neg": {
+          "T_sum": 6673,
+          "deg": 179,
+          "nondeg": 21,
+          "succ": 200,
+          "inv": 0,
+          "esc": 0
+        },
+        "ctrl": {
+          "T_sum": 6210,
+          "deg": 179,
+          "nondeg": 21,
+          "succ": 200,
+          "inv": 0
+        }
+      },
+      "checks": {
+        "invariant_zero_violations": true,
+        "nondegenerate_recovery_100pct": true,
+        "speedup_within_0.08_of_inv_sqrt2": false,
+        "normalized_T_neg_in_0.90_1.15": false,
+        "escape_rate_within_0.010_of_1_over_32": true,
+        "welch_abs_le_3.0": true
+      },
+      "curve_verdict": "REFUTES"
+    },
+    {
+      "p": 12007,
+      "b": 22,
+      "r": 12007,
+      "P": [
+        2,
+        1640
+      ],
+      "N": 200,
+      "mean_T_std": 207.24,
+      "mean_T_neg": 34.345,
+      "mean_T_ctrl": 31.3,
+      "rho_hat_Tneg_over_Tstd": 0.1657257286238178,
+      "abs_rho_minus_inv_sqrt2": 0.5413810525627296,
+      "T_neg_over_sqrt_pi_r_over_4": 0.3536725263784215,
+      "T_std_over_sqrt_pi_r_over_2": 1.5090248436271971,
+      "escape_sum": 196,
+      "T_neg_sum": 6869,
+      "eta_hat": 0.02853399330324647,
+      "abs_eta_minus_1_over_32": 0.00271600669675353,
+      "welch_t_neg_vs_ctrl": 1.2006309464638476,
+      "invariant_violations": 0,
+      "nondegenerate_first_collisions": 230,
+      "degenerate_first_collisions": 370,
+      "recovery_after_degenerate": 370,
+      "successful_recoveries": 600,
+      "incorrect_recoveries": 0,
+      "branch_increments_Rj_eq_O": 1,
+      "per_mode": {
+        "std": {
+          "T_sum": 41448,
+          "deg": 0,
+          "nondeg": 200,
+          "succ": 200,
+          "inv": 0
+        },
+        "neg": {
+          "T_sum": 6869,
+          "deg": 180,
+          "nondeg": 20,
+          "succ": 200,
+          "inv": 0,
+          "esc": 0
+        },
+        "ctrl": {
+          "T_sum": 6260,
+          "deg": 190,
+          "nondeg": 10,
+          "succ": 200,
+          "inv": 0
+        }
+      },
+      "checks": {
+        "invariant_zero_violations": true,
+        "nondegenerate_recovery_100pct": true,
+        "speedup_within_0.08_of_inv_sqrt2": false,
+        "normalized_T_neg_in_0.90_1.15": false,
+        "escape_rate_within_0.010_of_1_over_32": true,
+        "welch_abs_le_3.0": true
+      },
+      "curve_verdict": "REFUTES"
+    },
+    {
+      "p": 15013,
+      "b": 35,
+      "r": 15073,
+      "P": [
+        1,
+        1123
+      ],
+      "N": 200,
+      "mean_T_std": 243.89,
+      "mean_T_neg": 31.31,
+      "mean_T_ctrl": 33.775,
+      "rho_hat_Tneg_over_Tstd": 0.12837754725491,
+      "abs_rho_minus_inv_sqrt2": 0.5787292339316374,
+      "T_neg_over_sqrt_pi_r_over_4": 0.2877652030825219,
+      "T_std_over_sqrt_pi_r_over_2": 1.5850180256609692,
+      "escape_sum": 179,
+      "T_neg_sum": 6262,
+      "eta_hat": 0.028585116576173745,
+      "abs_eta_minus_1_over_32": 0.002664883423826255,
+      "welch_t_neg_vs_ctrl": -0.9730413643357952,
+      "invariant_violations": 0,
+      "nondegenerate_first_collisions": 227,
+      "degenerate_first_collisions": 373,
+      "recovery_after_degenerate": 373,
+      "successful_recoveries": 600,
+      "incorrect_recoveries": 0,
+      "branch_increments_Rj_eq_O": 1,
+      "per_mode": {
+        "std": {
+          "T_sum": 48778,
+          "deg": 0,
+          "nondeg": 200,
+          "succ": 200,
+          "inv": 0
+        },
+        "neg": {
+          "T_sum": 6262,
+          "deg": 185,
+          "nondeg": 15,
+          "succ": 200,
+          "inv": 0,
+          "esc": 0
+        },
+        "ctrl": {
+          "T_sum": 6755,
+          "deg": 188,
+          "nondeg": 12,
+          "succ": 200,
+          "inv": 0
+        }
+      },
+      "checks": {
+        "invariant_zero_violations": true,
+        "nondegenerate_recovery_100pct": true,
+        "speedup_within_0.08_of_inv_sqrt2": false,
+        "normalized_T_neg_in_0.90_1.15": false,
+        "escape_rate_within_0.010_of_1_over_32": true,
+        "welch_abs_le_3.0": true
+      },
+      "curve_verdict": "REFUTES"
+    },
+    {
+      "p": 18013,
+      "b": 19,
+      "r": 18181,
+      "P": [
+        1,
+        3025
+      ],
+      "N": 200,
+      "mean_T_std": 259.0,
+      "mean_T_neg": 31.9,
+      "mean_T_ctrl": 32.575,
+      "rho_hat_Tneg_over_Tstd": 0.12316602316602317,
+      "abs_rho_minus_inv_sqrt2": 0.5839407580205243,
+      "T_neg_over_sqrt_pi_r_over_4": 0.26695426205157025,
+      "T_std_over_sqrt_pi_r_over_2": 1.5326074846864837,
+      "escape_sum": 174,
+      "T_neg_sum": 6380,
+      "eta_hat": 0.02727272727272727,
+      "abs_eta_minus_1_over_32": 0.003977272727272729,
+      "welch_t_neg_vs_ctrl": -0.27806908262362773,
+      "invariant_violations": 0,
+      "nondegenerate_first_collisions": 224,
+      "degenerate_first_collisions": 376,
+      "recovery_after_degenerate": 376,
+      "successful_recoveries": 600,
+      "incorrect_recoveries": 0,
+      "branch_increments_Rj_eq_O": 0,
+      "per_mode": {
+        "std": {
+          "T_sum": 51800,
+          "deg": 0,
+          "nondeg": 200,
+          "succ": 200,
+          "inv": 0
+        },
+        "neg": {
+          "T_sum": 6380,
+          "deg": 187,
+          "nondeg": 13,
+          "succ": 200,
+          "inv": 0,
+          "esc": 0
+        },
+        "ctrl": {
+          "T_sum": 6515,
+          "deg": 189,
+          "nondeg": 11,
+          "succ": 200,
+          "inv": 0
+        }
+      },
+      "checks": {
+        "invariant_zero_violations": true,
+        "nondegenerate_recovery_100pct": true,
+        "speedup_within_0.08_of_inv_sqrt2": false,
+        "normalized_T_neg_in_0.90_1.15": false,
+        "escape_rate_within_0.010_of_1_over_32": true,
+        "welch_abs_le_3.0": true
+      },
+      "curve_verdict": "REFUTES"
+    }
+  ],
+  "runtime_seconds": 16.187925100326538
+}
