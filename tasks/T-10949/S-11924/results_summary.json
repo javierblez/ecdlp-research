@@ -1,0 +1,11 @@
+{
+  "zbar_Fx": 0.280563,
+  "zbar_Fyx": 1.481005,
+  "max_abs_z_structured": 2.999084,
+  "pooled_control_p5_z": -0.632956,
+  "pooled_control_p95_z": 0.637089,
+  "cond1_all_abs_z_le_3": true,
+  "cond2_abs_zbar_le_1_25": false,
+  "cond3_rank_K_minus_1_and_kernel_logs": false,
+  "hypothesis_supported": false
+}
